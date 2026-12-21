@@ -825,7 +825,11 @@
     const contactCanvas = document.getElementById("contactCanvas");
     if (!bgCanvas) return;
 
-    const dpr = Math.min(window.devicePixelRatio || 1, 1.75);
+    const mobileGL = window.matchMedia("(max-width: 768px)");
+    function getMaxDpr() {
+      return mobileGL.matches ? 1 : Math.min(window.devicePixelRatio || 1, 1.5);
+    }
+    const dpr = getMaxDpr();
     const clock = new THREE.Clock();
 
     const COLORS = {
@@ -1397,7 +1401,7 @@
         antialias: true,
         powerPreference: "high-performance"
       });
-      heroRenderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      heroRenderer.setPixelRatio(getMaxDpr());
       heroRenderer.setClearColor(0x000000, 0);
 
       heroScene = new THREE.Scene();
@@ -1903,7 +1907,7 @@
         antialias: true,
         powerPreference: "high-performance"
       });
-      contactRenderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      contactRenderer.setPixelRatio(getMaxDpr());
       contactRenderer.setClearColor(0x000000, 0);
 
       contactScene = new THREE.Scene();
@@ -2006,7 +2010,7 @@
       const size = Math.round(Math.max(1, Math.min(frameEl.clientWidth, frameEl.clientHeight)));
       if (Math.abs(size - heroSize) < 1) return;
       heroSize = size;
-      heroRenderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      heroRenderer.setPixelRatio(getMaxDpr());
       heroRenderer.setSize(size, size, false);
       heroCamera.aspect = 1;
       heroCamera.updateProjectionMatrix();
@@ -2017,7 +2021,7 @@
       const width = Math.round(Math.max(1, contactCanvas.clientWidth));
       if (Math.abs(width - contactSize) < 1) return;
       contactSize = width;
-      contactRenderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      contactRenderer.setPixelRatio(getMaxDpr());
       contactRenderer.setSize(width, width, false);
       contactCamera.aspect = 1;
       contactCamera.updateProjectionMatrix();
@@ -2027,11 +2031,12 @@
       const width = window.innerWidth;
       const height = Math.max(1, window.innerHeight);
 
-      bgRenderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+      const nextDpr = getMaxDpr();
+      bgRenderer.setPixelRatio(nextDpr);
       bgRenderer.setSize(width, height, false);
       bgCamera.aspect = width / height;
       bgCamera.updateProjectionMatrix();
-      starMaterial.uniforms.uPixelRatio.value = Math.min(window.devicePixelRatio || 1, 1.75);
+      starMaterial.uniforms.uPixelRatio.value = nextDpr;
 
       sizeHero();
       sizeContact();
@@ -2057,10 +2062,23 @@
       contactObserver.observe(contactCanvas);
     }
 
+    let loopPaused = false;
+    let rafId = 0;
+
+    function resumeLoop() {
+      if (!loopPaused) return;
+      loopPaused = false;
+      if (clock && typeof clock.oldTime === "number") {
+        clock.oldTime = performance.now();
+      }
+      rafId = requestAnimationFrame(frame);
+    }
+
     if (heroCanvas && "IntersectionObserver" in window) {
       const heroObserver = new IntersectionObserver(
         (entries) => {
           heroInView = entries[0].isIntersecting;
+          if (heroInView) resumeLoop();
         },
         { threshold: 0.01 }
       );
@@ -2071,6 +2089,7 @@
       const contactObserver = new IntersectionObserver(
         (entries) => {
           contactInView = entries[0].isIntersecting;
+          if (contactInView) resumeLoop();
         },
         { threshold: 0.01 }
       );
@@ -2324,8 +2343,17 @@
         contactRenderer.render(contactScene, contactCamera);
       }
 
-      bgRenderer.render(bgScene, bgCamera);
-      requestAnimationFrame(frame);
+      if (heroInView || frameCount % 2 === 0) {
+        bgRenderer.render(bgScene, bgCamera);
+      }
+
+      /* pause the full WebGL loop when neither the hero nor the contact
+         canvas is visible, so phones stay cool while scrolling the page */
+      if (heroInView || contactInView) {
+        rafId = requestAnimationFrame(frame);
+      } else {
+        loopPaused = true;
+      }
     }
 
     if (prefersReduced) {
@@ -2341,7 +2369,7 @@
       return;
     }
 
-    requestAnimationFrame(frame);
+    rafId = requestAnimationFrame(frame);
   }
 
   /* ---------------------------------------------------------------------
@@ -4131,7 +4159,7 @@
     return;
   }
 
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setPixelRatio(window.matchMedia("(max-width: 768px)").matches ? 1 : Math.min(window.devicePixelRatio || 1, 1.5));
   renderer.setClearColor(0x000000, 0);
   if ("outputColorSpace" in renderer && THREE.SRGBColorSpace) {
     renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -4930,7 +4958,7 @@
     const height = canvas.clientHeight || 380;
     const aspect = width / height || 1;
 
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.setPixelRatio(window.matchMedia("(max-width: 768px)").matches ? 1 : Math.min(window.devicePixelRatio || 1, 1.5));
     renderer.setSize(width, height, false);
 
     camera.aspect = aspect;
@@ -5079,7 +5107,7 @@
     return;
   }
 
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setPixelRatio(window.matchMedia("(max-width: 768px)").matches ? 1 : Math.min(window.devicePixelRatio || 1, 1.5));
   renderer.setSize(150, 150, false);
   renderer.setClearAlpha(0);
 

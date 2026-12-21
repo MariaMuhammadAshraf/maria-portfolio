@@ -10011,3 +10011,45 @@ div:has(> h3):not(:has(article)):not([class*="card"]):not([class*="bento"]):not(
     animation: none !important;
   }
 }
+
+/* ====================================================================== */
+/* PERFORMANCE — MOBILE BACKDROP-FILTER REDUCTION                         */
+/* Lighter blur on glass/cards inside @media (max-width: 768px) only.     */
+/* ====================================================================== */
+@media (max-width: 768px) {
+  .glass,
+  .glass::before,
+  .creative-card::before,
+  .btn-ghost,
+  .badge,
+  .filter-group,
+  .shot-badge,
+  .site-header.is-scrolled,
+  .nav,
+  .main-nav,
+  .metrics-strip,
+  .ide__frame,
+  .palette__scrim,
+  .palette__panel,
+  .video-modal__scrim,
+  .video-modal__box,
+  .arch-modal__scrim,
+  .arch-modal__box,
+  .tech-tag,
+  .tech-filter,
+  .maria-ai__panel,
+  .maria-ai__toggle,
+  .maria-ai__label,
+  .dlv-card__inner,
+  .cert-card,
+  .footer-3d-finale__card,
+  #about .about-cards > article,
+  .about-card,
+  .project-card,
+  .skill-card,
+  .creative-card,
+  .tech-badge {
+    -webkit-backdrop-filter: blur(4px) !important;
+    backdrop-filter: blur(4px) !important;
+  }
+}
