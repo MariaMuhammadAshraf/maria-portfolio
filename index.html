@@ -1,0 +1,1951 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maria Muhammad Ashraf — Software Engineer &amp; Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Maria Muhammad Ashraf — Software Engineer and Full-Stack Developer working across MERN, Python, ASP.NET, WordPress and UI/UX." />
+  <meta name="theme-color" content="#060913" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='%23070A09' stroke='%23D4AF37' stroke-width='2.5'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Inter,Segoe UI,Helvetica,Arial,sans-serif' font-size='25' font-weight='800' letter-spacing='-1.2'%3E%3Ctspan fill='%23F9FAFB'%3EM%3C/tspan%3E%3Ctspan fill='%2334D399'%3EA%3C/tspan%3E%3C/text%3E%3C/svg%3E" />
+
+  <!-- ---- SEO ---- -->
+  <meta name="author" content="Maria Muhammad Ashraf" />
+  <meta name="keywords" content="Maria Muhammad Ashraf, Full-Stack Software Engineer, MERN Stack Developer, React.js, Node.js, Python, ASP.NET, C#, WordPress Developer, UI/UX Designer, Portfolio" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- ---- Open Graph / social share ---- -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Maria Muhammad Ashraf — Portfolio" />
+  <meta property="og:title" content="Maria Muhammad Ashraf — Full-Stack Software Engineer (MERN, Python, ASP.NET, WordPress)" />
+  <meta property="og:description" content="Portfolio of Maria Muhammad Ashraf — Full-Stack Software Engineer building production MERN, Python, ASP.NET and WordPress products, plus live client websites and UI/UX work." />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="og-cover.jpg" />
+  <meta property="og:image:alt" content="Maria Muhammad Ashraf — Full-Stack Software Engineer" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Maria Muhammad Ashraf — Full-Stack Software Engineer (MERN, Python, ASP.NET, WordPress)" />
+  <meta name="twitter:description" content="Production MERN, Python, ASP.NET and WordPress systems, live client websites and considered UI/UX — built end to end." />
+  <meta name="twitter:image" content="og-cover.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=20261207u" />
+</head>
+<body id="top">
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__crest">
+      <span class="preloader__ring preloader__ring--emerald"></span>
+      <span class="preloader__ring preloader__ring--gold"></span>
+      <span class="preloader__monogram">MA</span>
+    </div>
+    <p class="preloader__label">Maria Ashraf · Software Engineer</p>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+  <div class="bg-overlay" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Maria Ashraf — home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-monogram">MA</span>
+        </span>
+        <span class="brand-text">Maria Ashraf</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="nav-hire">Hire Me</a>
+      </nav>
+
+      <div class="nav-live" role="status" aria-live="off" aria-label="Available for hire. Local time in Karachi, Pakistan">
+        <span class="nav-live__dot" aria-hidden="true"></span>
+        <span class="nav-live__avail">Available for Hire</span>
+        <span class="nav-live__city">Karachi, PK</span>
+        <span class="nav-live__time"><span id="pktClock">--:--:--</span><span class="nav-live__zone">PKT</span></span>
+      </div>
+
+      <button class="nav-k" id="paletteTrigger" type="button" aria-haspopup="dialog" aria-controls="palette" aria-label="Open command palette">
+        <svg class="nav-k__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.6-3.6" /></svg>
+        <span class="nav-k__text">Quick jump</span>
+        <kbd class="nav-k__kbd" id="paletteKeys">⌘K</kbd>
+      </button>
+
+      <a href="#contact" class="btn btn-primary btn-sm header-cta magnetic">
+        Hire Me
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-aurora" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="badge hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Available for Full-Stack &amp; UI/UX Roles
+          </div>
+
+          <h1 class="hero-title">
+            Maria
+            <span class="grad">Muhammad Ashraf</span>
+          </h1>
+
+          <p class="hero-role">
+            <span id="typedText"></span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-bio">
+            Dedicated Full-Stack Developer and Software Engineer with expertise in MERN stack,
+            Python, WordPress, and specialized UI/UX design. Proven experience in delivering
+            real-world client projects and responsive web applications with a focus on modern
+            aesthetics and clean code.
+          </p>
+
+          <ul class="hero-creds" aria-label="Career highlights">
+            <li>10+ Live Deployments</li>
+            <li>ADSE Software Engineer</li>
+            <li>AI &amp; Full-Stack Systems</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary magnetic">
+              Explore 3D Projects
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" /></svg>
+            </a>
+            <a href="https://github.com/MariaMuhammadAshraf" target="_blank" rel="noopener" class="btn btn-ghost magnetic">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.42c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a10.9 10.9 0 0 1 5.79 0c2.2-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.8.55A11.5 11.5 0 0 0 12 .5Z" /></svg>
+              GitHub Profile
+            </a>
+            <a href="./Maria_Muhammad_Ashraf_CV.pdf" download="Maria_Muhammad_Ashraf_CV.pdf" class="btn btn-ghost btn-cv magnetic">
+              Download CV
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 11l5 5 5-5M5 20h14" /></svg>
+            </a>
+          </div>
+
+          <div class="hero-stack">
+            <span class="hero-stack-label">Core stack</span>
+            <ul>
+              <li>MERN</li>
+              <li>Python</li>
+              <li>ASP.NET</li>
+              <li>WordPress</li>
+              <li>UI/UX</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="orb-frame">
+            <canvas id="heroCanvas" aria-hidden="true"></canvas>
+            <span class="orb-tick orb-tick--tl" aria-hidden="true"></span>
+            <span class="orb-tick orb-tick--br" aria-hidden="true"></span>
+          </div>
+          <p class="orb-caption"><span class="live-dot" aria-hidden="true"></span>Live WebGL — reacts to cursor &amp; scroll</p>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="hero-scroll-line"></span>
+        Scroll to explore
+      </div>
+    </section>
+
+    <!-- ============ IMPACT METRICS ============ -->
+    <section class="metrics" id="impact" aria-label="Career impact at a glance">
+      <div class="container">
+        <div class="glass metrics-strip">
+          <span class="sheen-sweep" aria-hidden="true"></span>
+          <div class="metric">
+            <p class="metric-value">11<span aria-hidden="true">+</span></p>
+            <p class="metric-label">Production &amp; Full-Stack Projects</p>
+          </div>
+          <div class="metric">
+            <p class="metric-value">3<span aria-hidden="true">+</span> <em>Yrs</em></p>
+            <p class="metric-label">Software Engineering (ADSE)</p>
+          </div>
+          <div class="metric">
+            <p class="metric-value">6 <em>Stacks</em></p>
+            <p class="metric-label">MERN &bull; Python &bull; ASP.NET &bull; Flutter</p>
+          </div>
+          <div class="metric">
+            <p class="metric-value">100<span aria-hidden="true">%</span></p>
+            <p class="metric-label">Responsive &amp; Client-Ready Delivery</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section--about" id="about">
+      <div class="container about-grid">
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span aria-hidden="true"></span>About</p>
+          <h2 class="section-title">Building thoughtful products, <span class="about-accent">from database to pixel.</span></h2>
+          <p class="lead">
+            I’m a Software Engineer and Full-Stack Developer who enjoys the full journey of a
+            product — modelling the data, engineering the interface, and refining the details
+            that make a site feel considered.
+          </p>
+          <p class="body-text">
+            My work spans MERN and Python applications, ASP.NET systems and custom WordPress
+            builds for real clients. Alongside development, I bring a designer’s eye to layout,
+            typography and interaction, so the finished product is as clear as the code behind it.
+          </p>
+          <a href="#experience" class="text-link">
+            See where I’ve worked
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+        </div>
+
+        <div class="about-cards">
+          <article class="glass about-card">
+            <span class="sheen-sweep" aria-hidden="true"></span>
+            <p class="panel-badge about-tag"><span class="panel-dot" aria-hidden="true"></span>CORE ARCHITECTURE</p>
+            <span class="about-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6" /></svg>
+            </span>
+            <h3>Full-Stack Engineering</h3>
+            <p>End-to-end product work across MERN, Python and ASP.NET, from schema to interface.</p>
+          </article>
+          <article class="glass about-card">
+            <span class="sheen-sweep" aria-hidden="true"></span>
+            <p class="panel-badge about-tag"><span class="panel-dot" aria-hidden="true"></span>CUSTOM PLATFORMS</p>
+            <span class="about-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18Z" /></svg>
+            </span>
+            <h3>CMS &amp; WordPress</h3>
+            <p>Custom themes, ACF-driven content and client-editable, responsive builds.</p>
+          </article>
+          <article class="glass about-card">
+            <span class="sheen-sweep" aria-hidden="true"></span>
+            <p class="panel-badge about-tag"><span class="panel-dot" aria-hidden="true"></span>VISUAL SYSTEMS</p>
+            <span class="about-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L12 16.9 6.4 20l1.4-6.2L3 9.5l6.4-.6L12 3Z" /></svg>
+            </span>
+            <h3>UI/UX &amp; Branding</h3>
+            <p>Interface design plus logo, print and social systems for client brands.</p>
+          </article>
+          <article class="glass about-card">
+            <span class="sheen-sweep" aria-hidden="true"></span>
+            <p class="panel-badge about-tag"><span class="panel-dot" aria-hidden="true"></span>SMART AUTOMATION</p>
+            <span class="about-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="12" rx="3" /><path d="M9 3v4M15 3v4M9 13h.01M15 13h.01" /></svg>
+            </span>
+            <h3>AI-Integrated Apps</h3>
+            <p>Practical AI features such as assistants and smart matching inside real products.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3D LAPTOP SHOWCASE ============ -->
+    <section id="laptop-3d-showcase" class="laptop-3d-showcase" aria-labelledby="laptopShowcaseTitle">
+      <div class="container">
+        <header class="laptop-3d-showcase__head" data-reveal>
+          <p class="eyebrow"><span aria-hidden="true"></span>Full-Stack Ecosystem</p>
+          <h2 class="laptop-3d-showcase__title" id="laptopShowcaseTitle">Built Across Every Layer of the Modern Web</h2>
+        </header>
+        <div class="laptop-3d-showcase__stage">
+          <canvas id="laptop3dCanvas" class="laptop-3d-showcase__canvas" aria-label="3D laptop surrounded by orbiting language logos" role="img"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span aria-hidden="true"></span>Experience</p>
+          <h2 class="section-title">Work experience &amp; creative design timeline</h2>
+          <p class="section-lead">
+            Development roles in agency and product teams, paired with hands-on brand and
+            creative work for client businesses.
+          </p>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline-item" data-reveal>
+            <div class="glass exp-card" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="exp-top">
+                <div>
+                  <h3 class="exp-role">WordPress Intern</h3>
+                  <p class="exp-company">Wolke Consultancy</p>
+                </div>
+                <span class="chip chip-cyan">Short-term Paid Internship</span>
+              </div>
+              <p class="exp-desc">
+                Contributed to live client websites, translating designs into custom WordPress
+                themes and keeping content editable for the people who use it.
+              </p>
+              <ul class="exp-list">
+                <li>Worked on real-world client projects</li>
+                <li>Custom WordPress theme development</li>
+                <li>Template customization</li>
+                <li>Responsive layout fixes</li>
+                <li>ACF-based dynamic content integration</li>
+                <li>UI &amp; performance optimization</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <div class="glass exp-card" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="exp-top">
+                <div>
+                  <h3 class="exp-role">Jr. Custom Developer</h3>
+                  <p class="exp-company">Prime Technology Pvt Ltd</p>
+                </div>
+                <span class="chip chip-indigo">Paid Probationary Role</span>
+              </div>
+              <p class="exp-desc">
+                Built and refined business pages with Elementor and custom styling, focusing on
+                layout consistency across breakpoints and frontend polish.
+              </p>
+              <ul class="exp-list">
+                <li>WordPress theme customization</li>
+                <li>Elementor-based page development</li>
+                <li>Responsive layout optimization</li>
+                <li>Frontend UI enhancements</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="creative-block">
+          <header class="creative-head" data-reveal>
+            <h3>Creative &amp; branding work</h3>
+            <p>Identity, print and social design delivered alongside development projects.</p>
+          </header>
+
+          <div class="creative-grid">
+            <article class="glass creative-card" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <svg class="creative-art" viewBox="0 0 320 96" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="crtArt01" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#D4AF37" stop-opacity="0.9" />
+                    <stop offset="1" stop-color="#10B981" stop-opacity="0.6" />
+                  </linearGradient>
+                </defs>
+                <path d="M28 26h44v44H28z" fill="none" stroke="url(#crtArt01)" stroke-width="1.3" />
+                <path d="M28 48h44M50 26v44" stroke="url(#crtArt01)" stroke-width="0.9" stroke-opacity="0.6" />
+                <path d="M96 70V26l22 30 22-30v44" fill="none" stroke="url(#crtArt01)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M166 26h42v44h-42z" fill="none" stroke="url(#crtArt01)" stroke-width="1.1" stroke-opacity="0.8" />
+                <path d="M166 38h42M166 50h42M166 62h24" stroke="url(#crtArt01)" stroke-width="0.9" stroke-opacity="0.5" />
+                <circle cx="240" cy="48" r="15" fill="none" stroke="url(#crtArt01)" stroke-width="1.1" stroke-opacity="0.85" />
+                <circle cx="240" cy="48" r="4.5" fill="url(#crtArt01)" fill-opacity="0.9" />
+                <path d="M272 26h40v18h-40zM272 52h40v18h-40z" fill="none" stroke="url(#crtArt01)" stroke-width="0.9" stroke-opacity="0.55" />
+              </svg>
+              <span class="creative-num" aria-hidden="true">01</span>
+              <h4>We Work</h4>
+              <p>Logo design and letterhead design for a workspace brand.</p>
+              <ul class="creative-tags">
+                <li>Logo</li>
+                <li>Letterhead</li>
+              </ul>
+            </article>
+            <article class="glass creative-card" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <svg class="creative-art" viewBox="0 0 320 96" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="crtArt02" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#D4AF37" stop-opacity="0.95" />
+                    <stop offset="1" stop-color="#10B981" stop-opacity="0.55" />
+                  </linearGradient>
+                </defs>
+                <path d="M82 24a26 26 0 1 0 0 48 20 20 0 1 1 0-48Z" fill="url(#crtArt02)" fill-opacity="0.9" />
+                <circle cx="158" cy="48" r="21" fill="none" stroke="url(#crtArt02)" stroke-width="1.2" />
+                <path d="M158 21v-6M158 81v-6M131 48h-6M191 48h-6" stroke="url(#crtArt02)" stroke-width="1.2" stroke-linecap="round" />
+                <path d="M158 31l5 17-5-5-5 5z" fill="url(#crtArt02)" fill-opacity="0.85" />
+                <rect x="212" y="28" width="54" height="44" rx="5" fill="none" stroke="url(#crtArt02)" stroke-width="1.1" stroke-opacity="0.85" />
+                <rect x="220" y="20" width="54" height="44" rx="5" fill="none" stroke="url(#crtArt02)" stroke-width="1.1" stroke-opacity="0.5" />
+                <path d="M220 33h40M220 42h26" stroke="url(#crtArt02)" stroke-width="0.9" stroke-opacity="0.45" />
+                <circle cx="288" cy="28" r="7" fill="none" stroke="url(#crtArt02)" stroke-width="1" stroke-opacity="0.7" />
+              </svg>
+              <span class="creative-num" aria-hidden="true">02</span>
+              <h4>Haram Tours</h4>
+              <p>Logo, letterhead, flyers and Instagram video editing for a travel company.</p>
+              <ul class="creative-tags">
+                <li>Logo</li>
+                <li>Flyers</li>
+                <li>Video</li>
+              </ul>
+            </article>
+            <article class="glass creative-card" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <svg class="creative-art" viewBox="0 0 320 96" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="crtArt03" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#10B981" stop-opacity="0.85" />
+                    <stop offset="1" stop-color="#D4AF37" stop-opacity="0.75" />
+                  </linearGradient>
+                </defs>
+                <path d="M74 26l18 10v20L74 66 56 56V36z" fill="none" stroke="url(#crtArt03)" stroke-width="1.6" />
+                <path d="M66 51l8-15 8 15" fill="none" stroke="url(#crtArt03)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <rect x="118" y="24" width="34" height="48" rx="6" fill="none" stroke="url(#crtArt03)" stroke-width="1.2" stroke-opacity="0.85" />
+                <rect x="164" y="32" width="34" height="40" rx="6" fill="none" stroke="url(#crtArt03)" stroke-width="1.1" stroke-opacity="0.65" />
+                <rect x="210" y="38" width="34" height="34" rx="6" fill="none" stroke="url(#crtArt03)" stroke-width="1" stroke-opacity="0.5" />
+                <path d="M118 36h34M118 44h20" stroke="url(#crtArt03)" stroke-width="0.9" stroke-opacity="0.55" />
+                <path d="M262 32h36M262 46h36M262 60h24" stroke="url(#crtArt03)" stroke-width="1" stroke-opacity="0.6" />
+              </svg>
+              <span class="creative-num" aria-hidden="true">03</span>
+              <h4>BOA Supplements</h4>
+              <p>Social media post design for a supplements brand.</p>
+              <ul class="creative-tags">
+                <li>Social</li>
+                <li>Layout</li>
+              </ul>
+            </article>
+            <article class="glass creative-card" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <svg class="creative-art" viewBox="0 0 320 96" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="crtArt04" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#D4AF37" stop-opacity="0.9" />
+                    <stop offset="1" stop-color="#10B981" stop-opacity="0.55" />
+                  </linearGradient>
+                </defs>
+                <circle cx="52" cy="34" r="11" fill="#D4AF37" fill-opacity="0.85" />
+                <circle cx="80" cy="34" r="11" fill="#10B981" fill-opacity="0.7" />
+                <circle cx="108" cy="34" r="11" fill="#F3D37A" fill-opacity="0.55" />
+                <circle cx="52" cy="62" r="11" fill="#0f766e" fill-opacity="0.85" />
+                <circle cx="80" cy="62" r="11" fill="#a7f3d0" fill-opacity="0.4" />
+                <circle cx="108" cy="62" r="11" fill="none" stroke="url(#crtArt04)" stroke-width="1.2" />
+                <rect x="146" y="24" width="152" height="48" rx="6" fill="none" stroke="url(#crtArt04)" stroke-width="1.1" stroke-opacity="0.8" />
+                <path d="M158 36h62M158 46h100M158 56h74" stroke="url(#crtArt04)" stroke-width="1" stroke-opacity="0.5" />
+                <path d="M270 36h16M270 46h16M270 56h10" stroke="url(#crtArt04)" stroke-width="2" stroke-opacity="0.7" />
+              </svg>
+              <span class="creative-num" aria-hidden="true">04</span>
+              <h4>Meemseen PJS</h4>
+              <p>Flyers and visual moodboard design created for brand identity and marketing campaigns.</p>
+              <ul class="creative-tags">
+                <li>Flyers</li>
+                <li>Moodboard</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head section-head--split" data-reveal>
+          <div>
+            <p class="eyebrow"><span aria-hidden="true"></span>Projects</p>
+            <h2 class="section-title">Technical projects &amp; case studies</h2>
+          </div>
+          <p class="section-lead">
+            Full-stack systems built for real workflows, plus live client websites designed,
+            developed and shipped end to end.
+          </p>
+        </header>
+
+        <!-- ---------- Featured full-stack & software ---------- -->
+        <div class="project-block">
+          <header class="project-block-head" data-reveal>
+            <span class="project-block-index" aria-hidden="true">01</span>
+            <h3 class="project-block-title">Featured Full-Stack &amp; Software Projects</h3>
+            <span class="project-block-line" aria-hidden="true"></span>
+            <span class="project-block-meta">Systems &amp; platforms</span>
+          </header>
+
+          <div class="filter-bar" data-reveal>
+            <div class="filter-group" role="group" aria-label="Filter featured projects by category">
+              <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-filter="mern" aria-pressed="false">MERN Stack</button>
+              <button type="button" class="filter-btn" data-filter="flutter" aria-pressed="false">Flutter</button>
+              <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI &amp; Web</button>
+              <button type="button" class="filter-btn" data-filter="aspnet" aria-pressed="false">ASP.NET &amp; C#</button>
+            </div>
+            <span class="filter-count" id="filterCount">8 projects</span>
+          </div>
+
+          <div class="projects-grid projects-grid--featured" id="projectsGrid">
+
+            <article class="glass project-card" data-category="ai" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="project-visual">
+                <div class="shot-chrome" aria-hidden="true">
+                  <span class="shot-dots"><i></i><i></i><i></i></span>
+                  <span class="shot-url">career-mind-ai-skill-swap-h8kx.vercel.app</span>
+                </div>
+                <div class="shot-media">
+                  <video
+                    class="shot-video"
+                    src="./careermind.mp4"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    aria-label="CareerMind AI demo video preview — press play to watch"
+                  ></video>
+                </div>
+                <span class="shot-badge shot-badge--video">• LIVE &amp; VIDEO</span>
+                <span class="project-index">01</span>
+                <span class="project-category">Python &amp; AI</span>
+                <svg class="project-glyph" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M10 12h28a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H23l-9 6v-6h-4a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4Z" /><path d="M17 20h13M17 26h8" />
+                  <path d="M36 15.5l1.6 3.4 3.4 1.6-3.4 1.6-1.6 3.4-1.6-3.4-3.4-1.6 3.4-1.6 1.6-3.4Z" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>CareerMind AI &amp; SkillSwap Coach</h3>
+                <p class="project-sub">AI-Powered Career Mentorship &amp; Peer Skill-Exchange Platform</p>
+                <p class="project-desc">
+                  Full-stack Python and React intelligent platform combining an AI career mentor
+                  chatbot with peer-to-peer skill swapping, personalized roadmaps, and interactive
+                  guidance.
+                </p>
+                <ul class="tags">
+                  <li>Python</li><li>React</li><li>AI Chatbot</li><li>REST API</li>
+                </ul>
+                <div class="project-links">
+                  <a class="project-link project-link--demo" href="https://career-mind-ai-skill-swap-h8kx.vercel.app/" target="_blank" rel="noopener noreferrer">
+                    Live Demo
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                  </a>
+                  <button type="button" class="project-link project-link--video" data-video-demo data-video-src="./careermind.mp4" data-video-title="CareerMind AI &amp; SkillSwap Coach — AI-Powered Career Mentorship">
+                    Watch Full Demo <span aria-hidden="true">▶</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass project-card" data-category="mern" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="project-visual">
+                <div class="shot-chrome" aria-hidden="true">
+                  <span class="shot-dots"><i></i><i></i><i></i></span>
+                  <span class="shot-url">event-managemant-system…vercel.app</span>
+                </div>
+                <div class="shot-media">
+                  <img class="shot-img" src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fevent-managemant-system-mern-stack-dvlh-l29zx33zc.vercel.app%2F?w=800" alt="Live preview of the EventSphere event platform" width="800" height="450" loading="lazy" decoding="async" onerror="this.remove()" />
+                </div>
+                <span class="shot-badge">Live</span>
+                <span class="project-index">02</span>
+                <span class="project-category">MERN Stack</span>
+                <svg class="project-glyph" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="6" y="9" width="36" height="30" rx="4" /><path d="M6 19h36M14 26h6M14 32h10" />
+                  <circle cx="35" cy="27" r="4" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>EventSphere</h3>
+                <p class="project-sub">Full-Stack Event Management System</p>
+                <p class="project-desc">
+                  Comprehensive full-stack platform featuring dedicated Admin, Exhibitor, and
+                  Attendee panels.
+                </p>
+                <ul class="tags">
+                  <li>React.js</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li>
+                </ul>
+                <div class="project-links">
+                  <a class="project-link project-link--demo" href="https://event-managemant-system-mern-stack-dvlh-l29zx33zc.vercel.app/" target="_blank" rel="noopener">
+                    Live Demo
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                  </a>
+                  <button type="button" class="project-link project-link--arch" data-arch="eventsphere" aria-haspopup="dialog" aria-controls="archModal">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.6" /><rect x="14" y="3" width="7" height="7" rx="1.6" /><rect x="8.5" y="14" width="7" height="7" rx="1.6" /><path d="M6.5 10v2.5h11V10M12 12.5V14" /></svg>
+                    Blueprint
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass project-card" data-category="mern" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="project-visual">
+                <div class="shot-chrome" aria-hidden="true">
+                  <span class="shot-dots"><i></i><i></i><i></i></span>
+                  <span class="shot-url">service-management-system-orpin.vercel.app</span>
+                </div>
+                <div class="shot-media">
+                  <img class="shot-img" src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fservice-management-system-orpin.vercel.app%2F?w=800" alt="Live preview of the Service Management System platform" width="800" height="450" loading="lazy" decoding="async" onerror="this.remove()" />
+                </div>
+                <span class="shot-badge">Live</span>
+                <span class="project-index">03</span>
+                <span class="project-category">MERN Stack</span>
+                <svg class="project-glyph" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M24 6 42 15 24 24 6 15 24 6Z" /><path d="M6 24l18 9 18-9M6 33l18 9 18-9" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>Service Management System</h3>
+                <p class="project-sub">Multi-Role Full-Stack Service Platform</p>
+                <p class="project-desc">
+                  Multi-role full-stack service platform with separate Admin, Users, and Provider
+                  dashboards for seamless service booking.
+                </p>
+                <ul class="tags">
+                  <li>React.js</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li>
+                </ul>
+                <div class="project-links">
+                  <a class="project-link project-link--demo" href="https://service-management-system-orpin.vercel.app/" target="_blank" rel="noopener">
+                    Live Demo
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                  </a>
+                  <button type="button" class="project-link project-link--arch" data-arch="service-management" aria-haspopup="dialog" aria-controls="archModal">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.6" /><rect x="14" y="3" width="7" height="7" rx="1.6" /><rect x="8.5" y="14" width="7" height="7" rx="1.6" /><path d="M6.5 10v2.5h11V10M12 12.5V14" /></svg>
+                    Blueprint
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass project-card" data-category="aspnet" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="project-visual">
+                <div class="shot-chrome" aria-hidden="true">
+                  <span class="shot-dots"><i></i><i></i><i></i></span>
+                  <span class="shot-url">petzilla — asp.net mvc · sql server</span>
+                </div>
+                <div class="shot-media">
+                  <video
+                    class="shot-video"
+                    src="./petzilla-demo.mp4"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    aria-label="PetZilla demo video preview — press play to watch"
+                  ></video>
+                </div>
+                <span class="shot-badge shot-badge--video">Video Demo</span>
+                <span class="project-index">04</span>
+                <span class="project-category">ASP.NET &amp; C#</span>
+                <svg class="project-glyph" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="24" cy="24" r="13" /><circle cx="24" cy="24" r="5" />
+                  <path d="M24 5v6M24 37v6M5 24h6M37 24h6M10 10l4 4M34 34l4 4M38 10l-4 4M14 34l-4 4" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>PetZilla</h3>
+                <p class="project-sub">AI-Integrated Pet Adoption System &amp; AI Chatbot</p>
+                <p class="project-desc">
+                  Intelligent pet adoption platform integrated with an AI chatbot for user
+                  assistance and smart matching.
+                </p>
+                <ul class="tags">
+                  <li>ASP.NET</li><li>C#</li><li>SQL Server</li><li>AI Chatbot</li>
+                </ul>
+                <div class="project-links">
+                  <button type="button" class="project-link project-link--video" data-video-demo data-video-src="./petzilla-demo.mp4" data-video-title="PetZilla — AI Pet Adoption System &amp; AI Chatbot">
+                    Watch Full Demo <span aria-hidden="true">▶</span>
+                  </button>
+                  <a class="project-link" href="https://github.com/MariaMuhammadAshraf" target="_blank" rel="noopener">
+                    GitHub Repository
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                  </a>
+                  <button type="button" class="project-link project-link--arch" data-arch="petzilla" aria-haspopup="dialog" aria-controls="archModal">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.6" /><rect x="14" y="3" width="7" height="7" rx="1.6" /><rect x="8.5" y="14" width="7" height="7" rx="1.6" /><path d="M6.5 10v2.5h11V10M12 12.5V14" /></svg>
+                    Blueprint
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass project-card" data-category="aspnet" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="project-visual">
+                <div class="shot-chrome" aria-hidden="true">
+                  <span class="shot-dots"><i></i><i></i><i></i></span>
+                  <span class="shot-url">helpdesk — asp.net mvc · sql server</span>
+                </div>
+                <div class="shot-media">
+                  <video
+                    class="shot-video"
+                    src="./helpdesk-demo.mp4"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    aria-label="Online Help Desk demo video preview — press play to watch"
+                  ></video>
+                </div>
+                <span class="shot-badge shot-badge--video">Video Demo</span>
+                <span class="project-index">05</span>
+                <span class="project-category">ASP.NET &amp; C#</span>
+                <svg class="project-glyph" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="7" y="10" width="34" height="28" rx="4" /><path d="M7 18h34M14 25h8M14 31h14" />
+                  <path d="M32 24h4v6h-4z" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>Online Help Desk Management System</h3>
+                <p class="project-sub">Enterprise Ticketing &amp; Support Platform</p>
+                <p class="project-desc">
+                  Enterprise ticketing and support management web application built for streamlined
+                  issue tracking and resolution.
+                </p>
+                <ul class="tags">
+                  <li>ASP.NET</li><li>C#</li><li>SQL Server</li>
+                </ul>
+                <div class="project-links">
+                  <button type="button" class="project-link project-link--video" data-video-demo data-video-src="./helpdesk-demo.mp4" data-video-title="Online Help Desk Management System — Ticketing &amp; Support Platform">
+                    Watch Full Demo <span aria-hidden="true">▶</span>
+                  </button>
+                  <a class="project-link" href="https://github.com/MariaMuhammadAshraf" target="_blank" rel="noopener">
+                    GitHub Repository
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                  </a>
+                  <button type="button" class="project-link project-link--arch" data-arch="helpdesk" aria-haspopup="dialog" aria-controls="archModal">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.6" /><rect x="14" y="3" width="7" height="7" rx="1.6" /><rect x="8.5" y="14" width="7" height="7" rx="1.6" /><path d="M6.5 10v2.5h11V10M12 12.5V14" /></svg>
+                    Blueprint
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass project-card" data-category="ai" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="project-visual">
+                <div class="shot-chrome" aria-hidden="true">
+                  <span class="shot-dots"><i></i><i></i><i></i></span>
+                  <span class="shot-url">autotutor.netlify.app</span>
+                </div>
+                <div class="shot-media">
+                  <video
+                    class="shot-video"
+                    src="./autotutor.mp4.mp4"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    aria-label="AutoTutor demo video preview — press play to watch"
+                  ></video>
+                </div>
+                <span class="shot-badge shot-badge--video">• LIVE &amp; VIDEO</span>
+                <span class="project-index">06</span>
+                <span class="project-category">AI &amp; Web</span>
+                <svg class="project-glyph" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M24 9 42 17l-18 8-18-8 18-8Z" /><path d="M14 21v9c0 3.4 4.5 6 10 6s10-2.6 10-6v-9" /><path d="M42 17v10" />
+                  <circle cx="42" cy="29" r="2.6" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>AutoTutor</h3>
+                <p class="project-sub">Intelligent AI Tutoring &amp; Study Assistant</p>
+                <p class="project-desc">
+                  Interactive AI-driven educational platform that teaches and guides learners
+                  dynamically with smart explanations and personalized study support.
+                </p>
+                <ul class="tags">
+                  <li>AI Integration</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li>
+                </ul>
+                <div class="project-links">
+                  <a class="project-link project-link--demo" href="https://autotutor.netlify.app/" target="_blank" rel="noopener noreferrer">
+                    Live Demo
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                  </a>
+                  <button type="button" class="project-link project-link--video" data-video-demo data-video-src="./autotutor.mp4.mp4" data-video-title="AutoTutor — Intelligent AI Tutoring &amp; Study Assistant">
+                    Watch Full Demo <span aria-hidden="true">▶</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass project-card" data-category="ai" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="project-visual">
+                <div class="shot-chrome" aria-hidden="true">
+                  <span class="shot-dots"><i></i><i></i><i></i></span>
+                  <span class="shot-url">festivaleventworldwide.netlify.app</span>
+                </div>
+                <div class="shot-media">
+                  <img class="shot-img" src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffestivaleventworldwide.netlify.app%2F?w=800" alt="Live preview of the Moonlight Festivals cultural events portal" width="800" height="450" loading="lazy" decoding="async" onerror="this.remove()" />
+                </div>
+                <span class="shot-badge">Live</span>
+                <span class="project-index">07</span>
+                <span class="project-category">AI &amp; Web</span>
+                <svg class="project-glyph" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="22" cy="25" r="13" /><path d="M9 25h26M22 12c4 4 6 8 6 13s-2 9-6 13c-4-4-6-8-6-13s2-9 6-13Z" />
+                  <path d="M36 9a4.4 4.4 0 0 0 4.4 4.4A4.4 4.4 0 0 0 36 17.8a4.4 4.4 0 0 0-4.4-4.4A4.4 4.4 0 0 0 36 9Z" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>Moonlight Festivals</h3>
+                <p class="project-sub">Worldwide Festivals &amp; Cultural Discovery Platform</p>
+                <p class="project-desc">
+                  Comprehensive multi-country and multi-religion festival showcase featuring
+                  interactive galleries, regional filters, and global celebration guides.
+                </p>
+                <ul class="tags">
+                  <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive UI</li>
+                </ul>
+                <div class="project-links">
+                  <a class="project-link project-link--demo" href="https://festivaleventworldwide.netlify.app/" target="_blank" rel="noopener">
+                    Live Demo
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass project-card" data-category="flutter" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="project-visual">
+                <div class="shot-chrome" aria-hidden="true">
+                  <span class="shot-dots"><i></i><i></i><i></i></span>
+                  <span class="shot-url">laptopecommerceapp.netlify.app</span>
+                </div>
+                <div class="shot-media" style="display: flex !important; align-items: center !important; justify-content: center !important; height: 220px !important; width: 100% !important; background: radial-gradient(circle at center, #0c1d16 0%, #040907 100%) !important; overflow: hidden !important; position: relative !important;">
+                  <video src="laptopharbor.mp4#t=20" controls preload="metadata" playsinline style="width: 100% !important; height: 100% !important; object-fit: contain !important; background: #060e0b !important; display: block !important;"></video>
+                </div>
+                <span class="shot-badge shot-badge--video">• LIVE &amp; VIDEO</span>
+                <span class="project-index">08</span>
+                <span class="project-category">Flutter</span>
+                <svg class="project-glyph" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="12" width="30" height="20" rx="3" /><path d="M5 36h38" /><path d="M21 41h6" />
+                  <path d="M16 20h7l-3.5 5H19l2.5 4-6-5h2l2-4Z" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>LaptopHarbor</h3>
+                <p class="project-sub">Flutter Mobile &amp; Web E-Commerce Storefront</p>
+                <p class="project-desc">
+                  Modern cross-platform laptop shopping application built with Flutter, featuring
+                  product catalogs, sleek UI components, and responsive storefront navigation.
+                </p>
+                <ul class="tags">
+                  <li>Flutter</li><li>Dart</li><li>E-Commerce UI</li><li>Responsive</li>
+                </ul>
+                <div class="project-links">
+                  <a class="project-link project-link--demo" href="https://laptopecommerceapp.netlify.app/" target="_blank" rel="noopener noreferrer">
+                    Live Demo
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                  </a>
+                  <button type="button" class="project-link project-link--video" data-video-demo data-video-src="./laptopharbor.mp4" data-video-title="LaptopHarbor — Flutter Mobile &amp; Web E-Commerce Storefront">
+                    Watch Full Demo <span aria-hidden="true">▶</span>
+                  </button>
+                  <button type="button" class="project-link project-link--arch" data-arch="laptopharbor" aria-haspopup="dialog" aria-controls="archModal">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.6" /><rect x="14" y="3" width="7" height="7" rx="1.6" /><rect x="8.5" y="14" width="7" height="7" rx="1.6" /><path d="M6.5 10v2.5h11V10M12 12.5V14" /></svg>
+                    Blueprint
+                  </button>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ---------- Client & live web projects ---------- -->
+        <div class="project-block" id="client-work">
+          <header class="project-block-head" data-reveal>
+            <span class="project-block-index" aria-hidden="true">02</span>
+            <h3 class="project-block-title">Client &amp; Live Web Projects</h3>
+            <span class="project-block-line" aria-hidden="true"></span>
+            <span class="project-block-meta">Shipped &amp; live</span>
+          </header>
+
+          <div class="projects-grid projects-grid--client" id="clientProjectsGrid">
+
+            <article class="glass project-card" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="project-visual">
+                <div class="shot-chrome" aria-hidden="true">
+                  <span class="shot-dots"><i></i><i></i><i></i></span>
+                  <span class="shot-url">digitalmarketinghtmlcssjs.netlify.app</span>
+                </div>
+                <div class="shot-media">
+                  <img class="shot-img" src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fdigitalmarketinghtmlcssjs.netlify.app%2F?w=800" alt="Live preview of the PayItself Marketing website" width="800" height="450" loading="lazy" decoding="async" onerror="this.remove()" />
+                </div>
+                <span class="shot-badge">Live</span>
+                <span class="project-index">05</span>
+                <span class="project-category">Frontend / Agency</span>
+                <svg class="project-glyph" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M10 34V20M20 34V12M30 34V24M40 34V16" /><path d="M7 39h34" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>PayItself Marketing</h3>
+                <p class="project-sub">Creative Digital Agency</p>
+                <p class="project-desc">
+                  High-converting digital marketing agency website featuring growth strategies,
+                  video testimonials, and lead-generation funnels.
+                </p>
+                <ul class="tags">
+                  <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+                </ul>
+                <div class="project-links">
+                  <a class="project-link project-link--demo" href="https://digitalmarketinghtmlcssjs.netlify.app/" target="_blank" rel="noopener">
+                    Live Demo
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass project-card" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="project-visual">
+                <div class="shot-chrome" aria-hidden="true">
+                  <span class="shot-dots"><i></i><i></i><i></i></span>
+                  <span class="shot-url">blackstonedemodrive.netlify.app</span>
+                </div>
+                <div class="shot-media">
+                  <img class="shot-img" src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fblackstonedemodrive.netlify.app%2F?w=800" alt="Live preview of the Blackstone Luxe Limo website" width="800" height="450" loading="lazy" decoding="async" onerror="this.remove()" />
+                </div>
+                <span class="shot-badge">Live</span>
+                <span class="project-index">06</span>
+                <span class="project-category">WordPress / Luxury Rental</span>
+                <svg class="project-glyph" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 32h30M13 32v-6l5-3h12l5 3v6" /><circle cx="17" cy="35" r="3" /><circle cx="33" cy="35" r="3" />
+                  <path d="M16 23V17h9l4 3" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>Blackstone Luxe Limo</h3>
+                <p class="project-sub">Luxury Limousine &amp; Chauffeur Rental</p>
+                <p class="project-desc">
+                  Luxury limousine and chauffeur rental platform with fleet showcase, hourly pricing
+                  tiers, and interactive ride booking.
+                </p>
+                <ul class="tags">
+                  <li>WordPress</li><li>Custom Theme</li><li>Booking UI</li>
+                </ul>
+                <div class="project-links">
+                  <a class="project-link project-link--demo" href="https://blackstonedemodrive.netlify.app/" target="_blank" rel="noopener">
+                    Live Demo
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass project-card" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="project-visual">
+                <div class="shot-chrome" aria-hidden="true">
+                  <span class="shot-dots"><i></i><i></i><i></i></span>
+                  <span class="shot-url">shingoshingaridemo.netlify.app</span>
+                </div>
+                <div class="shot-media">
+                  <img class="shot-img" src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fshingoshingaridemo.netlify.app%2F?w=800" alt="Live preview of the Limodrive — Shingari Car Rental website" width="800" height="450" loading="lazy" decoding="async" onerror="this.remove()" />
+                </div>
+                <span class="shot-badge">Live</span>
+                <span class="project-index">07</span>
+                <span class="project-category">WordPress / Automotive</span>
+                <svg class="project-glyph" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 30h34M11 30l4-9h18l4 9" /><circle cx="16" cy="33" r="3.5" /><circle cx="32" cy="33" r="3.5" />
+                  <path d="M19 21v-5h10v5" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>Limodrive – Shingari Car Rental</h3>
+                <p class="project-sub">Luxury Vehicle Rental Storefront</p>
+                <p class="project-desc">
+                  Premier luxury vehicle rental and booking storefront featuring exotic car
+                  listings, FAQs, and reservation tools.
+                </p>
+                <ul class="tags">
+                  <li>WordPress</li><li>Elementor</li><li>WooCommerce</li>
+                </ul>
+                <div class="project-links">
+                  <a class="project-link project-link--demo" href="https://shingoshingaridemo.netlify.app/" target="_blank" rel="noopener">
+                    Live Demo
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass project-card" data-tilt>
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="project-visual">
+                <div class="shot-chrome" aria-hidden="true">
+                  <span class="shot-dots"><i></i><i></i><i></i></span>
+                  <span class="shot-url">demoschooldriving.netlify.app</span>
+                </div>
+                <div class="shot-media">
+                  <img class="shot-img" src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fdemoschooldriving.netlify.app%2F?w=800" alt="Live preview of the Dummies Traffic School website" width="800" height="450" loading="lazy" decoding="async" onerror="this.remove()" />
+                </div>
+                <span class="shot-badge">Live</span>
+                <span class="project-index">08</span>
+                <span class="project-category">WordPress / EdTech</span>
+                <svg class="project-glyph" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 17 24 8l18 9-18 9-18-9Z" /><path d="M13 22v9c0 3 5 5 11 5s11-2 11-5v-9" /><path d="M42 17v10" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>Dummies Traffic School</h3>
+                <p class="project-sub">Online Traffic School Portal</p>
+                <p class="project-desc">
+                  Online traffic school and defensive driving course portal with state
+                  certifications, course guides, and instant enrollment UI.
+                </p>
+                <ul class="tags">
+                  <li>WordPress</li><li>ACF</li><li>Responsive UI</li>
+                </ul>
+                <div class="project-links">
+                  <a class="project-link project-link--demo" href="https://demoschooldriving.netlify.app/" target="_blank" rel="noopener">
+                    Live Demo
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DELIVERABLES — 5-PILLAR 3D STAGE ============ -->
+    <section class="section deliverables-3d-stage" id="deliverables-3d-stage" aria-labelledby="deliverablesTitle">
+      <div class="container">
+        <header class="section-head section-head--split" data-reveal>
+          <div>
+            <p class="eyebrow"><span aria-hidden="true"></span>End-to-End Engineering Workflow</p>
+            <h2 class="section-title" id="deliverablesTitle">Deliverables: Requirements and Planning</h2>
+          </div>
+          <p class="section-lead">
+            Every production build ships with structured wireframes, system architecture, schema
+            design, technical specs, and clean Git version control.
+          </p>
+        </header>
+
+        <div class="dlv-stage" data-reveal>
+          <div class="dlv-carousel" data-dlv-track>
+            <div class="dlv-grid" data-dlv-grid>
+
+            <article class="dlv-card" style="--i: 0" data-dlv-card data-dlv-key="wireframes" data-offset="-2" tabindex="0" role="button" aria-expanded="false" aria-label="Inspect the wireframes deliverable">
+              <div class="dlv-card__inner">
+                <span class="dlv-card__glow" aria-hidden="true"></span>
+                <span class="dlv-card__num">01</span>
+                <h3 class="dlv-card__label">• Wireframes</h3>
+                <div class="dlv-art" aria-hidden="true">
+                  <svg class="dlv-art__svg" viewBox="0 0 220 120" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <rect x="8" y="8" width="204" height="104" rx="9" opacity="0.45" />
+                    <path d="M8 26h204" opacity="0.7" />
+                    <circle cx="18" cy="17" r="2" fill="currentColor" stroke="none" class="dlv-blink" />
+                    <circle cx="26" cy="17" r="2" fill="currentColor" stroke="none" opacity="0.5" />
+                    <rect x="20" y="36" width="56" height="30" rx="4" />
+                    <rect x="20" y="74" width="56" height="24" rx="4" opacity="0.55" />
+                    <rect x="86" y="36" width="60" height="62" rx="4" class="dlv-dash" />
+                    <rect x="156" y="36" width="44" height="18" rx="4" opacity="0.85" />
+                    <rect x="156" y="60" width="44" height="38" rx="4" opacity="0.5" />
+                    <path d="M76 51h10M146 63h10M178 54v6" class="dlv-dash" opacity="0.8" />
+                    <path d="M76 51h70M178 54v6" class="dlv-flow" />
+                    <circle class="dlv-spark" cx="86" cy="51" r="2.6" fill="currentColor" stroke="none" />
+                  </svg>
+                </div>
+                <p class="dlv-card__caption">Low-to-high fidelity user journeys &amp; responsive screen flows.</p>
+                <span class="dlv-card__hint">Inspect artifact <span aria-hidden="true">→</span></span>
+              </div>
+            </article>
+
+            <article class="dlv-card" style="--i: 1" data-dlv-card data-dlv-key="architecture" data-offset="-1" tabindex="0" role="button" aria-expanded="false" aria-label="Inspect the architecture deliverable">
+              <div class="dlv-card__inner">
+                <span class="dlv-card__glow" aria-hidden="true"></span>
+                <span class="dlv-card__num">02</span>
+                <h3 class="dlv-card__label">• Architecture</h3>
+                <div class="dlv-art" aria-hidden="true">
+                  <svg class="dlv-art__svg" viewBox="0 0 220 120" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <rect x="6" y="45" width="52" height="32" rx="6" />
+                    <path d="M16 57h22M16 65h14" opacity="0.6" />
+                    <path d="M58 61h26" class="dlv-dash" />
+                    <path d="M84 61 106 39 128 61 106 83Z" />
+                    <path d="M128 61h16" class="dlv-dash" />
+                    <path d="M58 61h70M128 61h16" class="dlv-flow" />
+                    <rect x="144" y="14" width="62" height="24" rx="5" opacity="0.85" />
+                    <rect x="144" y="49" width="62" height="24" rx="5" />
+                    <rect x="144" y="84" width="62" height="24" rx="5" opacity="0.85" />
+                    <circle class="dlv-spark" cx="106" cy="61" r="3" fill="currentColor" stroke="none" />
+                    <circle class="dlv-blink" cx="175" cy="61" r="2.2" fill="currentColor" stroke="none" />
+                  </svg>
+                </div>
+                <p class="dlv-card__caption">Role-based API routing, JWT auth &amp; scalable system blueprints.</p>
+                <span class="dlv-card__hint">Inspect artifact <span aria-hidden="true">→</span></span>
+              </div>
+            </article>
+
+            <article class="dlv-card" style="--i: 2" data-dlv-card data-dlv-key="database" data-offset="0" tabindex="0" role="button" aria-expanded="false" aria-label="Inspect the database design deliverable">
+              <div class="dlv-card__inner">
+                <span class="dlv-card__glow" aria-hidden="true"></span>
+                <span class="dlv-card__num">03</span>
+                <h3 class="dlv-card__label">• Database Design</h3>
+                <div class="dlv-art" aria-hidden="true">
+                  <svg class="dlv-art__svg" viewBox="0 0 220 120" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <ellipse cx="44" cy="20" rx="24" ry="8" />
+                    <path d="M20 20v54a24 8 0 0 0 48 0V20" />
+                    <path d="M20 38a24 8 0 0 0 48 0M20 56a24 8 0 0 0 48 0" opacity="0.65" />
+                    <ellipse cx="44" cy="74" rx="24" ry="8" />
+                    <rect x="112" y="16" width="100" height="78" rx="6" />
+                    <path d="M112 36h100M112 56h100M112 76h100" opacity="0.7" />
+                    <path d="M136 16v78" opacity="0.55" />
+                    <path d="M92 50h20" class="dlv-dash" />
+                    <path d="M92 50h20M136 16v78" class="dlv-flow" />
+                    <circle class="dlv-spark" cx="120" cy="26" r="2.4" fill="currentColor" stroke="none" />
+                  </svg>
+                </div>
+                <p class="dlv-card__caption">Normalized SQL Server schemas &amp; indexed MongoDB collections.</p>
+                <span class="dlv-card__hint">Inspect artifact <span aria-hidden="true">→</span></span>
+              </div>
+            </article>
+
+            <article class="dlv-card" style="--i: 3" data-dlv-card data-dlv-key="notes" data-offset="1" tabindex="0" role="button" aria-expanded="false" aria-label="Inspect the design notes deliverable">
+              <div class="dlv-card__inner">
+                <span class="dlv-card__glow" aria-hidden="true"></span>
+                <span class="dlv-card__num">04</span>
+                <h3 class="dlv-card__label">• Design Notes</h3>
+                <div class="dlv-art" aria-hidden="true">
+                  <svg class="dlv-art__svg" viewBox="0 0 220 120" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <rect x="10" y="10" width="120" height="100" rx="7" />
+                    <path d="M28 32h58M28 46h74M28 60h44" opacity="0.75" />
+                    <rect x="28" y="74" width="12" height="12" rx="3" class="dlv-dash" />
+                    <path d="M31 80l3 3 5-6" class="dlv-blink" />
+                    <rect x="48" y="77" width="52" height="6" rx="3" opacity="0.45" />
+                    <circle cx="176" cy="58" r="24" class="dlv-dash" />
+                    <path d="M28 32h58M176 34v-8M152 58h-8" class="dlv-flow" />
+                    <circle cx="176" cy="58" r="9" />
+                    <path d="M176 34v-8M176 90v-8M152 58h-8M208 58h-8" opacity="0.7" />
+                    <circle class="dlv-spark" cx="176" cy="58" r="2.6" fill="currentColor" stroke="none" />
+                  </svg>
+                </div>
+                <p class="dlv-card__caption">API contracts, edge-case documentation &amp; sprint milestones.</p>
+                <span class="dlv-card__hint">Inspect artifact <span aria-hidden="true">→</span></span>
+              </div>
+            </article>
+
+            <article class="dlv-card" style="--i: 4" data-dlv-card data-dlv-key="git" data-offset="2" tabindex="0" role="button" aria-expanded="false" aria-label="Inspect the code repository deliverable">
+              <div class="dlv-card__inner">
+                <span class="dlv-card__glow" aria-hidden="true"></span>
+                <span class="dlv-card__num">05</span>
+                <h3 class="dlv-card__label">• Code Repository (Git)</h3>
+                <div class="dlv-art" aria-hidden="true">
+                  <svg class="dlv-art__svg" viewBox="0 0 220 120" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                    <rect x="8" y="12" width="120" height="96" rx="7" />
+                    <path d="M8 30h120" opacity="0.75" />
+                    <circle cx="20" cy="21" r="2" fill="currentColor" stroke="none" />
+                    <circle cx="28" cy="21" r="2" fill="currentColor" stroke="none" opacity="0.55" />
+                    <path d="M26 55l-9 6 9 6M44 55l9 6-9 6M38 51l-5 21" class="dlv-dash" />
+                    <path d="M150 104V46a28 28 0 0 1 28-28h18" />
+                    <path d="M150 104V46a28 28 0 0 1 28-28h18M160 74h40" class="dlv-flow" />
+                    <circle class="dlv-spark" cx="150" cy="104" r="3.6" fill="currentColor" stroke="none" />
+                    <circle cx="178" cy="18" r="3.6" fill="currentColor" stroke="none" opacity="0.65" />
+                    <circle cx="196" cy="18" r="3.6" fill="currentColor" stroke="none" />
+                    <path d="M160 74h40" class="dlv-dash" opacity="0.8" />
+                  </svg>
+                </div>
+                <p class="dlv-card__caption">Modular branches, clean PR history &amp; CI/CD deployment.</p>
+                <span class="dlv-card__hint">Inspect artifact <span aria-hidden="true">→</span></span>
+              </div>
+            </article>
+
+            </div>
+          </div>
+
+          <div class="dlv-controls">
+            <button type="button" class="dlv-nav" data-dlv-prev aria-label="Previous deliverable">&lsaquo;</button>
+            <div class="dlv-dots" data-dlv-dots role="tablist" aria-label="Deliverable pillars">
+              <button type="button" class="dlv-dot is-active" data-dlv-dot="0" role="tab" aria-selected="true" aria-label="Show wireframes"></button>
+              <button type="button" class="dlv-dot" data-dlv-dot="1" role="tab" aria-selected="false" aria-label="Show architecture"></button>
+              <button type="button" class="dlv-dot" data-dlv-dot="2" role="tab" aria-selected="false" aria-label="Show database design"></button>
+              <button type="button" class="dlv-dot" data-dlv-dot="3" role="tab" aria-selected="false" aria-label="Show design notes"></button>
+              <button type="button" class="dlv-dot" data-dlv-dot="4" role="tab" aria-selected="false" aria-label="Show code repository"></button>
+            </div>
+            <button type="button" class="dlv-nav" data-dlv-next aria-label="Next deliverable">&rsaquo;</button>
+          </div>
+
+          <div class="dlv-preview" data-dlv-preview aria-live="polite">
+            <span class="dlv-preview__pulse" aria-hidden="true"></span>
+            <div class="dlv-preview__body">
+              <span class="dlv-preview__eyebrow">Deliverable artifact preview</span>
+              <p class="dlv-preview__text" data-dlv-preview-text>Hover or tap a pillar to inspect the artifact it ships.</p>
+            </div>
+            <span class="dlv-preview__count" data-dlv-count>01 / 05</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span aria-hidden="true"></span>Skills</p>
+          <h2 class="section-title">Technical toolkit</h2>
+          <p class="section-lead">
+            A stack chosen for building complete products — from data models and APIs to
+            polished, responsive interfaces.
+          </p>
+
+          <div class="tech-filters" role="group" aria-label="Filter technical toolkit by category">
+            <button type="button" class="tech-filter is-active" data-filter="all" aria-pressed="true">All Stack</button>
+            <button type="button" class="tech-filter" data-filter="frontend" aria-pressed="false">Frontend &amp; UI</button>
+            <button type="button" class="tech-filter" data-filter="backend" aria-pressed="false">Backend &amp; Cloud</button>
+            <button type="button" class="tech-filter" data-filter="ai" aria-pressed="false">AI, Mobile &amp; CMS</button>
+          </div>
+        </header>
+
+        <div class="tech-showcase" data-reveal>
+          <ul class="tech-grid" aria-label="Tech stack and languages">
+            <li class="tech-badge" data-category="ai" style="--delay: 0s"><span class="tech-badge__pedestal"><img class="tech-badge__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="64" height="64" loading="lazy" decoding="async" /></span><span class="tech-badge__name">Python</span></li>
+            <li class="tech-badge" data-category="frontend" style="--delay: .25s"><span class="tech-badge__pedestal"><img class="tech-badge__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="64" height="64" loading="lazy" decoding="async" /></span><span class="tech-badge__name">JavaScript</span></li>
+            <li class="tech-badge" data-category="frontend" style="--delay: .5s"><span class="tech-badge__pedestal"><img class="tech-badge__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React.js" width="64" height="64" loading="lazy" decoding="async" /></span><span class="tech-badge__name">React.js</span></li>
+            <li class="tech-badge" data-category="backend" style="--delay: .75s"><span class="tech-badge__pedestal"><img class="tech-badge__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="64" height="64" loading="lazy" decoding="async" /></span><span class="tech-badge__name">Node.js</span></li>
+            <li class="tech-badge" data-category="backend" style="--delay: 1s"><span class="tech-badge__pedestal"><img class="tech-badge__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="64" height="64" loading="lazy" decoding="async" /></span><span class="tech-badge__name">MongoDB</span></li>
+            <li class="tech-badge" data-category="backend" style="--delay: 1.25s"><span class="tech-badge__pedestal"><img class="tech-badge__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg" alt="ASP.NET / .NET" width="64" height="64" loading="lazy" decoding="async" /></span><span class="tech-badge__name">ASP.NET</span></li>
+            <li class="tech-badge" data-category="backend" style="--delay: 1.5s"><span class="tech-badge__pedestal"><img class="tech-badge__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#" width="64" height="64" loading="lazy" decoding="async" /></span><span class="tech-badge__name">C#</span></li>
+            <li class="tech-badge" data-category="ai" style="--delay: 1.75s"><span class="tech-badge__pedestal"><img class="tech-badge__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt="Flutter" width="64" height="64" loading="lazy" decoding="async" /></span><span class="tech-badge__name">Flutter</span></li>
+            <li class="tech-badge tech-badge--light" data-category="ai" style="--delay: 2s"><span class="tech-badge__pedestal"><img class="tech-badge__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-plain.svg" alt="WordPress" width="64" height="64" loading="lazy" decoding="async" /></span><span class="tech-badge__name">WordPress</span></li>
+            <li class="tech-badge" data-category="frontend" style="--delay: 2.25s"><span class="tech-badge__pedestal"><img class="tech-badge__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" width="64" height="64" loading="lazy" decoding="async" /></span><span class="tech-badge__name">HTML5</span></li>
+            <li class="tech-badge" data-category="frontend" style="--delay: 2.5s"><span class="tech-badge__pedestal"><img class="tech-badge__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" width="64" height="64" loading="lazy" decoding="async" /></span><span class="tech-badge__name">CSS3</span></li>
+            <li class="tech-badge" data-category="frontend" style="--delay: 2.75s"><span class="tech-badge__pedestal"><img class="tech-badge__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="64" height="64" loading="lazy" decoding="async" /></span><span class="tech-badge__name">Tailwind</span></li>
+            <li class="tech-badge" data-category="backend" style="--delay: 3s"><span class="tech-badge__pedestal"><img class="tech-badge__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" width="64" height="64" loading="lazy" decoding="async" /></span><span class="tech-badge__name">MySQL</span></li>
+            <li class="tech-badge" data-category="backend" style="--delay: 3.25s"><span class="tech-badge__pedestal"><img class="tech-badge__logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git & GitHub" width="64" height="64" loading="lazy" decoding="async" /></span><span class="tech-badge__name">Git</span></li>
+          </ul>
+        </div>
+
+        <div class="skills-grid">
+          <article class="glass skill-card" data-tilt>
+            <span class="sheen-sweep" aria-hidden="true"></span>
+            <div class="bento-visual-banner">
+              <svg viewBox="0 0 320 88" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="bentoMern" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#D4AF37" />
+                    <stop offset="1" stop-color="#10B981" />
+                  </linearGradient>
+                </defs>
+                <circle class="bento-node" cx="46" cy="44" r="16" fill="none" stroke="#D4AF37" stroke-width="1.4" />
+                <circle class="bento-node" cx="46" cy="44" r="6" fill="#D4AF37" fill-opacity="0.9" />
+                <text x="46" y="76" text-anchor="middle" font-size="9" fill="#a7f3d0" font-family="monospace">React UI</text>
+                <line class="bento-flow" x1="62" y1="44" x2="138" y2="44" stroke="url(#bentoMern)" stroke-width="1.6" />
+                <rect class="bento-node" x="140" y="28" width="40" height="32" rx="6" fill="none" stroke="#10B981" stroke-width="1.4" />
+                <circle class="bento-node" cx="160" cy="44" r="5" fill="#10B981" fill-opacity="0.9" />
+                <text x="160" y="76" text-anchor="middle" font-size="9" fill="#a7f3d0" font-family="monospace">Node API</text>
+                <line class="bento-flow" x1="180" y1="44" x2="256" y2="44" stroke="url(#bentoMern)" stroke-width="1.6" />
+                <ellipse class="bento-node" cx="272" cy="34" rx="14" ry="5" fill="none" stroke="#D4AF37" stroke-width="1.4" />
+                <path class="bento-node" d="M258 34v20c0 2.8 6.3 5 14 5s14-2.2 14-5V34" fill="none" stroke="#D4AF37" stroke-width="1.4" />
+                <text x="272" y="76" text-anchor="middle" font-size="9" fill="#a7f3d0" font-family="monospace">MongoDB</text>
+              </svg>
+            </div>
+            <div class="skill-head">
+              <span class="skill-hex" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13 4l-2 16" /></svg>
+              </span>
+              <h3>Full-Stack Development</h3>
+            </div>
+            <p class="skill-note">MERN Stack</p>
+            <ul class="skill-tags">
+              <li>MongoDB</li><li>Express.js</li><li>React.js</li><li>Node.js</li>
+            </ul>
+          </article>
+
+          <article class="glass skill-card" data-tilt>
+            <span class="sheen-sweep" aria-hidden="true"></span>
+            <div class="bento-visual-banner">
+              <svg viewBox="0 0 320 88" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="bentoWp" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#D4AF37" />
+                    <stop offset="1" stop-color="#10B981" />
+                  </linearGradient>
+                </defs>
+                <rect x="20" y="16" width="120" height="56" rx="6" fill="none" stroke="#D4AF37" stroke-width="1.2" />
+                <rect x="20" y="16" width="120" height="12" rx="6" fill="none" stroke="#D4AF37" stroke-width="0.8" stroke-opacity="0.5" />
+                <circle cx="28" cy="22" r="2" fill="#10B981" />
+                <circle cx="36" cy="22" r="2" fill="#D4AF37" />
+                <circle cx="44" cy="22" r="2" fill="#a7f3d0" />
+                <rect class="bento-node" x="26" y="34" width="48" height="10" rx="2" fill="none" stroke="#10B981" stroke-width="1" />
+                <rect class="bento-node" x="78" y="34" width="56" height="10" rx="2" fill="none" stroke="#D4AF37" stroke-width="1" />
+                <rect class="bento-node" x="26" y="48" width="34" height="18" rx="2" fill="none" stroke="#D4AF37" stroke-width="1" />
+                <rect class="bento-node" x="64" y="48" width="70" height="18" rx="2" fill="none" stroke="#10B981" stroke-width="1" />
+                <text x="180" y="62" font-size="40" font-weight="700" fill="url(#bentoWp)" font-family="serif">W</text>
+                <circle class="bento-flow" cx="196" cy="48" r="26" fill="none" stroke="#D4AF37" stroke-width="1" stroke-dasharray="4 4" />
+                <circle class="bento-flow" cx="196" cy="48" r="34" fill="none" stroke="#10B981" stroke-width="0.8" stroke-dasharray="4 4" stroke-opacity="0.6" />
+                <rect x="240" y="24" width="60" height="40" rx="4" fill="none" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.7" />
+                <path d="M240 36h60M240 48h60M255 24v40M270 24v40M285 24v40" stroke="#10B981" stroke-width="0.6" stroke-opacity="0.5" />
+              </svg>
+            </div>
+            <div class="skill-head">
+              <span class="skill-hex" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" /></svg>
+              </span>
+              <h3>CMS &amp; Web Design</h3>
+            </div>
+            <p class="skill-note">WordPress ecosystem</p>
+            <ul class="skill-tags">
+              <li>WordPress Development</li><li>Custom Theme Customization</li><li>Elementor</li><li>ACF</li>
+            </ul>
+          </article>
+
+          <article class="glass skill-card" data-tilt>
+            <span class="sheen-sweep" aria-hidden="true"></span>
+            <div class="bento-visual-banner">
+              <svg viewBox="0 0 320 88" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="bentoProg" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#D4AF37" />
+                    <stop offset="1" stop-color="#10B981" />
+                  </linearGradient>
+                </defs>
+                <text x="24" y="56" font-size="28" fill="#D4AF37" font-family="monospace">&lt;/&gt;</text>
+                <text x="24" y="76" font-size="11" fill="#a7f3d0" font-family="monospace">{ }</text>
+                <path class="bento-flow" d="M70 44 L100 44 L100 24 L130 24" stroke="#10B981" stroke-width="1.4" fill="none" />
+                <path class="bento-flow" d="M100 44 L100 64 L130 64" stroke="#D4AF37" stroke-width="1.4" fill="none" />
+                <circle class="bento-node" cx="100" cy="44" r="4" fill="#D4AF37" />
+                <rect class="bento-node" x="132" y="16" width="52" height="16" rx="4" fill="none" stroke="#D4AF37" stroke-width="1" />
+                <text x="158" y="28" text-anchor="middle" font-size="9" fill="#a7f3d0" font-family="monospace">Python</text>
+                <rect class="bento-node" x="132" y="36" width="52" height="16" rx="4" fill="none" stroke="#10B981" stroke-width="1" />
+                <text x="158" y="48" text-anchor="middle" font-size="9" fill="#a7f3d0" font-family="monospace">C#</text>
+                <rect class="bento-node" x="132" y="56" width="52" height="16" rx="4" fill="none" stroke="#D4AF37" stroke-width="1" />
+                <text x="158" y="68" text-anchor="middle" font-size="9" fill="#a7f3d0" font-family="monospace">Dart</text>
+                <path class="bento-flow" d="M184 24 L220 24 L220 44 L250 44" stroke="url(#bentoProg)" stroke-width="1.4" fill="none" />
+                <path class="bento-flow" d="M184 44 L210 44" stroke="#10B981" stroke-width="1.4" fill="none" />
+                <path class="bento-flow" d="M184 64 L220 64 L220 44" stroke="#D4AF37" stroke-width="1.4" fill="none" />
+                <circle class="bento-node" cx="250" cy="44" r="5" fill="#10B981" />
+                <path d="M260 34h40M260 44h40M260 54h28" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.5" />
+              </svg>
+            </div>
+            <div class="skill-head">
+              <span class="skill-hex" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4v4M16 4h4v4M8 20H4v-4M16 20h4v-4M9 15l6-6M9 9l6 6" /></svg>
+              </span>
+              <h3>Programming &amp; Frameworks</h3>
+            </div>
+            <p class="skill-note">Application logic</p>
+            <ul class="skill-tags">
+              <li>Python</li><li>JavaScript (ES6+)</li><li>ASP.NET</li><li>C#</li><li>Flutter</li>
+            </ul>
+          </article>
+
+          <article class="glass skill-card" data-tilt>
+            <span class="sheen-sweep" aria-hidden="true"></span>
+            <div class="bento-visual-banner">
+              <svg viewBox="0 0 320 88" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="bentoFe" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#D4AF37" />
+                    <stop offset="1" stop-color="#10B981" />
+                  </linearGradient>
+                </defs>
+                <rect x="16" y="18" width="120" height="52" rx="4" fill="none" stroke="#D4AF37" stroke-width="1.2" />
+                <path d="M16 30h120" stroke="#D4AF37" stroke-width="0.8" stroke-opacity="0.5" />
+                <path class="bento-flow" d="M22 36h108M22 44h96M22 52h84M22 60h72" stroke="#10B981" stroke-width="0.9" stroke-opacity="0.6" />
+                <rect x="148" y="24" width="30" height="46" rx="4" fill="none" stroke="#10B981" stroke-width="1.2" />
+                <path d="M148 32h30" stroke="#10B981" stroke-width="0.8" stroke-opacity="0.5" />
+                <path class="bento-flow" d="M152 38h22M152 46h18M152 54h14" stroke="#D4AF37" stroke-width="0.9" stroke-opacity="0.6" />
+                <rect x="190" y="26" width="112" height="14" rx="4" fill="none" stroke="#D4AF37" stroke-width="1" />
+                <rect class="bento-node" x="194" y="29" width="18" height="8" rx="2" fill="#D4AF37" fill-opacity="0.9" />
+                <rect class="bento-node" x="216" y="29" width="18" height="8" rx="2" fill="#10B981" fill-opacity="0.9" />
+                <rect class="bento-node" x="238" y="29" width="18" height="8" rx="2" fill="#F3D37A" fill-opacity="0.7" />
+                <rect class="bento-node" x="260" y="29" width="18" height="8" rx="2" fill="#0f766e" fill-opacity="0.8" />
+                <rect class="bento-node" x="282" y="29" width="16" height="8" rx="2" fill="#a7f3d0" fill-opacity="0.6" />
+                <text x="192" y="58" font-size="16" fill="#D4AF37" font-family="serif" font-weight="700">Aa</text>
+                <text x="226" y="58" font-size="11" fill="#a7f3d0" font-family="monospace">grid: 12col</text>
+                <path class="bento-flow" d="M190 66h112" stroke="#D4AF37" stroke-width="0.8" stroke-dasharray="3 3" />
+              </svg>
+            </div>
+            <div class="skill-head">
+              <span class="skill-hex" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2" /><path d="M8 21h8M12 18v3M7 9h4M7 13h8" /></svg>
+              </span>
+              <h3>Frontend &amp; Styling</h3>
+            </div>
+            <p class="skill-note">Interface craft</p>
+            <ul class="skill-tags">
+              <li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Bootstrap 5</li>
+            </ul>
+          </article>
+
+          <article class="glass skill-card" data-tilt>
+            <span class="sheen-sweep" aria-hidden="true"></span>
+            <div class="bento-visual-banner">
+              <svg viewBox="0 0 320 88" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="bentoDb" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#D4AF37" />
+                    <stop offset="1" stop-color="#10B981" />
+                  </linearGradient>
+                </defs>
+                <ellipse class="bento-node" cx="40" cy="28" rx="16" ry="6" fill="none" stroke="#D4AF37" stroke-width="1.2" />
+                <path class="bento-node" d="M24 28v22c0 3.3 7.2 6 16 6s16-2.7 16-6V28" fill="none" stroke="#D4AF37" stroke-width="1.2" />
+                <ellipse cx="40" cy="50" rx="16" ry="6" fill="none" stroke="#D4AF37" stroke-width="0.8" stroke-opacity="0.5" />
+                <text x="40" y="76" text-anchor="middle" font-size="9" fill="#a7f3d0" font-family="monospace">SQL</text>
+                <ellipse class="bento-node" cx="92" cy="34" rx="14" ry="5" fill="none" stroke="#10B981" stroke-width="1.2" />
+                <path class="bento-node" d="M78 34v18c0 2.8 6.3 5 14 5s14-2.2 14-5V34" fill="none" stroke="#10B981" stroke-width="1.2" />
+                <text x="92" y="76" text-anchor="middle" font-size="9" fill="#a7f3d0" font-family="monospace">NoSQL</text>
+                <path class="bento-flow" d="M120 44 L150 44" stroke="#D4AF37" stroke-width="1.4" fill="none" />
+                <circle class="bento-node" cx="156" cy="44" r="5" fill="#D4AF37" />
+                <text x="156" y="30" text-anchor="middle" font-size="9" fill="#a7f3d0" font-family="monospace">main</text>
+                <path class="bento-flow" d="M156 44 L186 28 L216 28" stroke="#10B981" stroke-width="1.4" fill="none" />
+                <path class="bento-flow" d="M156 44 L186 60 L216 60" stroke="#D4AF37" stroke-width="1.4" fill="none" />
+                <circle class="bento-node" cx="216" cy="28" r="4" fill="#10B981" />
+                <circle class="bento-node" cx="216" cy="60" r="4" fill="#D4AF37" />
+                <text x="216" y="20" text-anchor="middle" font-size="9" fill="#a7f3d0" font-family="monospace">feature</text>
+                <path class="bento-flow" d="M216 28 L246 44" stroke="#10B981" stroke-width="1.4" fill="none" />
+                <path class="bento-flow" d="M216 60 L246 44" stroke="#D4AF37" stroke-width="1.4" fill="none" />
+                <circle class="bento-node" cx="252" cy="44" r="6" fill="#10B981" />
+                <text x="252" y="76" text-anchor="middle" font-size="9" fill="#a7f3d0" font-family="monospace">merge</text>
+                <path d="M262 34h40M262 44h40M262 54h28" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.5" />
+              </svg>
+            </div>
+            <div class="skill-head">
+              <span class="skill-hex" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3" /><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6" /></svg>
+              </span>
+              <h3>Databases &amp; Tools</h3>
+            </div>
+            <p class="skill-note">Data &amp; workflow</p>
+            <ul class="skill-tags">
+              <li>MySQL</li><li>SQL Server</li><li>GitHub</li><li>Git</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VERIFIED CERTIFICATIONS (3D) ============ -->
+    <section id="certifications-3d" class="certifications-3d">
+      <div class="certs-3d__glow" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head certs-3d__head cert-header section-header">
+          <p class="eyebrow certs-3d__eyebrow"><span aria-hidden="true"></span>Government-Verified Credentials</p>
+          <h2 class="section-title">Certifications &amp; <span class="certs-3d__accent">Continuous Learning</span></h2>
+          <p class="section-lead">
+            Official training certificates issued by DigiSkills.pk (Ministry of IT &amp; Telecom,
+            Ignite &amp; Virtual University) with verifiable credential IDs.
+          </p>
+        </header>
+
+        <div class="certs-3d__slider-viewport">
+          <div class="certs-3d__grid cert-grid">
+          <article class="cert-card cert-card--verified cert-card--diploma">
+            <span class="cert-card__holo" aria-hidden="true"></span>
+            <span class="cert-card__bar" aria-hidden="true"></span>
+            <div class="cert-card__top">
+              <span class="cert-card__tag cert-card__tag--diploma">• 3-Year Engineering Diploma</span>
+              <span class="cert-card__seal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5 12 4l10 5.5-10 5.5L2 9.5Z" /><path d="M6 12.2v4.1c0 1.9 2.7 3.4 6 3.4s6-1.5 6-3.4v-4.1" /><path d="M22 9.5v5" /></svg>
+              </span>
+            </div>
+            <h3 class="cert-card__title">Advanced Diploma in Software Engineering (ADSE)</h3>
+            <p class="cert-card__issuer">Aptech Learning • 3-Year ACCP Prime Program</p>
+            <p class="cert-card__desc">
+              Full-Stack Web Engineering, ASP.NET Core MVC, MERN Stack, Python, Machine Learning, Databases &amp; Big Data (Hadoop).
+            </p>
+            <p class="cert-card__status cert-card__status--diploma">Completed • Diploma issuance: Feb 2027</p>
+            <p class="cert-card__note">Official Diploma &amp; PDF • Updating Feb 2027</p>
+          </article>
+
+          <article class="cert-card cert-card--verified">
+            <span class="cert-card__holo" aria-hidden="true"></span>
+            <span class="cert-card__bar" aria-hidden="true"></span>
+            <div class="cert-card__top">
+              <span class="cert-card__tag">Verified Certificate</span>
+              <span class="cert-card__seal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.6 3.2 8.3 8 9 4.8-.7 8-4.4 8-9V6l-8-3Z" /><path d="m9 12 2 2 4-4" /></svg>
+              </span>
+            </div>
+            <h3 class="cert-card__title">Artificial Intelligence Using Python</h3>
+            <p class="cert-card__issuer">DigiSkills.pk • Ministry of IT &amp; Telecom • Virtual University</p>
+            <p class="cert-card__meta">DSTP3.0-Batch-03 (Apr 2026 – Jul 2026) • Issued: 20 Jul 2026</p>
+            <p class="cert-card__id">ID: <strong>N8GKTFWMK</strong></p>
+            <div class="cert-card__actions">
+              <a class="cert-btn cert-btn--primary" href="digiskills-python-ai.pdf" target="_blank" rel="noopener noreferrer">View Certificate PDF <span aria-hidden="true">📄</span></a>
+              <a class="cert-btn cert-btn--ghost" href="https://digiskills.pk/verify" target="_blank" rel="noopener noreferrer">Verify Online <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="cert-card cert-card--verified">
+            <span class="cert-card__holo" aria-hidden="true"></span>
+            <span class="cert-card__bar" aria-hidden="true"></span>
+            <div class="cert-card__top">
+              <span class="cert-card__tag">Verified Certificate</span>
+              <span class="cert-card__seal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.6 3.2 8.3 8 9 4.8-.7 8-4.4 8-9V6l-8-3Z" /><path d="m9 12 2 2 4-4" /></svg>
+              </span>
+            </div>
+            <h3 class="cert-card__title">WordPress Development &amp; CMS</h3>
+            <p class="cert-card__issuer">DigiSkills.pk • Ministry of IT &amp; Telecom • Virtual University</p>
+            <p class="cert-card__meta">DSTP3.0-Batch-01 (Aug 2025 – Nov 2025) • Issued: 17 Dec 2025</p>
+            <p class="cert-card__id">ID: <strong>A3GZZD4MK</strong></p>
+            <div class="cert-card__actions">
+              <a class="cert-btn cert-btn--primary" href="digiskills-wordpress.pdf" target="_blank" rel="noopener noreferrer">View Certificate PDF <span aria-hidden="true">📄</span></a>
+              <a class="cert-btn cert-btn--ghost" href="https://digiskills.pk/verify" target="_blank" rel="noopener noreferrer">Verify Online <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="cert-card cert-card--progress">
+            <span class="cert-card__holo" aria-hidden="true"></span>
+            <span class="cert-card__bar" aria-hidden="true"></span>
+            <div class="cert-card__top">
+              <span class="cert-card__tag cert-card__tag--progress">In Progress • Batch-05</span>
+              <span class="cert-card__seal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 8l7-5 7 5" /><circle cx="12" cy="12" r="9" /></svg>
+              </span>
+            </div>
+            <h3 class="cert-card__title">AI Assisted Software Development</h3>
+            <p class="cert-card__issuer">DigiSkills.pk • DSTP3.0-Batch-05 (Started Dec 01, 2026)</p>
+            <p class="cert-card__desc">
+              Advancing AI Assisted Software Development and modern Vibe Coding workflows.
+            </p>
+            <p class="cert-card__status">Active Trainee • Dec 2026</p>
+            <div class="cert-card__progress" role="progressbar" aria-valuemin="0" aria-valuemax="12" aria-valuenow="2" aria-label="DSTP3.0-Batch-05 course progress">
+              <div class="cert-card__progress-head">
+                <span>DSTP3.0-Batch-05 • Week 2/12</span>
+                <span class="cert-card__progress-val">17%</span>
+              </div>
+              <div class="cert-card__progress-track">
+                <span class="cert-card__progress-fill"></span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION + CONTACT ============ -->
+    <section class="section section--contact" id="contact">
+      <canvas id="contactCanvas" class="contact-globe" aria-hidden="true"></canvas>
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span aria-hidden="true"></span>Education &amp; Contact</p>
+          <h2 class="section-title">Let’s build something considered.</h2>
+          <p class="section-lead">
+            Open to full-stack and UI/UX roles, and selective freelance work. The fastest way to
+            reach me is email or LinkedIn.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-side">
+            <article class="glass edu-card">
+              <span class="sheen-sweep" aria-hidden="true"></span>
+              <div class="edu-top">
+                <span class="edu-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5Z" /><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5" /></svg>
+                </span>
+                <span class="chip chip-cyan">Completed</span>
+              </div>
+              <h3>Aptech Learning</h3>
+              <p class="edu-course">Diploma in Advanced Software Engineering — 3 Years</p>
+              <p class="edu-desc">
+                Software Engineering, Web/App Development, Databases &amp; AI Fundamentals.
+              </p>
+              <p class="edu-school">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-5 9 5v12M3 21h18M9 21v-6h6v6" /></svg>
+                St. Lawrence Govt Girls College
+              </p>
+            </article>
+
+            <div class="contact-list">
+              <a class="glass contact-row" href="tel:+923273880100">
+                <span class="sheen-sweep" aria-hidden="true"></span>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" /></svg>
+                </span>
+                <span class="contact-text"><span>Phone</span><strong>0327 3880100</strong></span>
+                <svg class="contact-arrow icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+              </a>
+              <div class="glass contact-row contact-row--email">
+                <span class="sheen-sweep" aria-hidden="true"></span>
+                <a class="contact-main" href="mailto:mariaqueen120@gmail.com">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5" /><path d="m3 7 9 6 9-6" /></svg>
+                  </span>
+                  <span class="contact-text"><span>Email</span><strong>mariaqueen120@gmail.com</strong></span>
+                </a>
+                <button class="copy-btn" id="copyEmail" type="button" data-email="mariaqueen120@gmail.com" aria-label="Copy email address mariaqueen120@gmail.com">
+                  <svg class="copy-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" /><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3h-7A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15" /></svg>
+                  <svg class="copy-btn__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7" /></svg>
+                  <span class="copy-btn__label">Copy</span>
+                </button>
+              </div>
+              <a class="glass contact-row" href="https://linkedin.com/in/maria-arbiani-65a68b30a/" target="_blank" rel="noopener">
+                <span class="sheen-sweep" aria-hidden="true"></span>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05a4.2 4.2 0 0 1 3.75-2.05c4 0 4.4 2.5 4.4 5.9V21h-4v-5.6c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V21h-3.8V9Z" /></svg>
+                </span>
+                <span class="contact-text"><span>LinkedIn</span><strong>maria-arbiani</strong></span>
+                <svg class="contact-arrow icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+              </a>
+              <a class="glass contact-row" href="https://github.com/MariaMuhammadAshraf" target="_blank" rel="noopener">
+                <span class="sheen-sweep" aria-hidden="true"></span>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.42c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a10.9 10.9 0 0 1 5.79 0c2.2-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.8.55A11.5 11.5 0 0 0 12 .5Z" /></svg>
+                </span>
+                <span class="contact-text"><span>GitHub</span><strong>MariaMuhammadAshraf</strong></span>
+                <svg class="contact-arrow icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="glass contact-form" id="contactForm" novalidate data-reveal>
+            <span class="sheen-sweep" aria-hidden="true"></span>
+            <div class="form-head">
+              <h3>Send a message</h3>
+              <p>Tell me a little about the role, product or project.</p>
+            </div>
+
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" />
+              <p class="field-error" id="nameError" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@company.com" autocomplete="email" />
+              <p class="field-error" id="emailError" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="A short brief is perfect."></textarea>
+              <p class="field-error" id="messageError" role="alert"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block magnetic" id="formSubmit">
+              <span class="btn-spinner" aria-hidden="true"></span>
+              <span class="btn-text">Send Message</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z" /></svg>
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 3D HOLOGRAPHIC AVAILABILITY FINALE ============ -->
+  <section id="footer-3d-finale" class="footer-3d-finale" aria-labelledby="footerFinaleTitle">
+    <div class="footer-3d-finale__card">
+      <div class="footer-3d-finale__globe">
+        <canvas id="footerGlobeCanvas" width="150" height="150" style="width: 150px; height: 150px; flex-shrink: 0; background: transparent;" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="footer-3d-finale__copy">
+        <p class="footer-3d-finale__status"><span class="footer-3d-finale__dot" aria-hidden="true"></span>KARACHI, PK • REMOTE WORLDWIDE • OPEN TO WORK</p>
+        <h2 class="footer-3d-finale__title" id="footerFinaleTitle">Ready to Architect Your Next Digital Product</h2>
+        <p class="footer-3d-finale__sub">Full-Stack Engineering • Python AI Automation • Custom WordPress &amp; 3D Web Experiences</p>
+      </div>
+
+      <div class="footer-3d-finale__actions">
+        <a href="#contact" class="footer-3d-finale__cta footer-3d-finale__cta--primary">Let's Talk ↗</a>
+        <button type="button" class="footer-3d-finale__cta footer-3d-finale__cta--secondary" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">Back to Top ↑</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-shell">
+      <div class="footer-main">
+        <a class="footer-brand" href="#top" aria-label="Maria Ashraf — back to top">
+          <span class="footer-monogram" aria-hidden="true">MA</span>
+          <span class="footer-identity">
+            <span class="footer-title">Maria Ashraf</span>
+            <span class="footer-role"><span class="footer-status-dot" aria-hidden="true"></span>Full-Stack Software Engineer · Building scalable web &amp; AI products</span>
+          </span>
+        </a>
+        <nav class="footer-links" aria-label="Footer links">
+          <a href="#projects">Projects</a>
+          <a href="#skills">Tech Stack</a>
+          <a href="https://github.com/MariaMuhammadAshraf" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/mariamuhammadashraf" target="_blank" rel="noopener">LinkedIn</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-note">© <span id="year">2026</span> Maria Muhammad Ashraf. Designed &amp; built from scratch.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ WHATSAPP FLOATING ACTION ============ -->
+  <a
+    class="wa-fab"
+    href="https://wa.me/923273880100?text=Hi%20Maria,%20I%20visited%20your%203D%20portfolio%20and%20would%20like%20to%20discuss%20a%20project."
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat with Maria on WhatsApp"
+  >
+    <span class="wa-fab__aura" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.464 3.488" /></svg>
+    <span class="wa-fab__tip" aria-hidden="true">WhatsApp</span>
+  </a>
+
+  <!-- ============ ASK MARIA AI ============ -->
+  <div class="maria-ai" id="mariaAi">
+    <div class="maria-ai__panel" id="mariaAiPanel" role="dialog" aria-label="Ask Maria AI assistant" aria-modal="false" hidden>
+      <div class="maria-ai__head">
+        <span class="maria-ai__avatar" aria-hidden="true">MA</span>
+        <div class="maria-ai__id">
+          <strong>Ask Maria AI</strong>
+          <span>Instant answers from my CV &amp; projects</span>
+        </div>
+        <button class="maria-ai__close" id="mariaAiClose" type="button" aria-label="Close Ask Maria AI">✕</button>
+      </div>
+
+      <div class="maria-ai__log" id="mariaAiLog" aria-live="polite" aria-atomic="false"></div>
+
+      <div class="maria-ai__chips" id="mariaAiChips">
+        <button type="button" data-prompt="Top Full-Stack Projects?">Top Full-Stack Projects?</button>
+        <button type="button" data-prompt="Tech Stack &amp; AI Skills?">Tech Stack &amp; AI Skills?</button>
+        <button type="button" data-prompt="Hire / Contact Maria">Hire / Contact Maria</button>
+      </div>
+
+      <form class="maria-ai__form" id="mariaAiForm" autocomplete="off">
+        <label class="sr-only" for="mariaAiInput">Ask a question</label>
+        <input class="maria-ai__input" id="mariaAiInput" type="text" placeholder="Ask about stack, projects, hiring…" autocomplete="off" spellcheck="false" />
+        <button class="maria-ai__send" type="submit" aria-label="Send question">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+        </button>
+      </form>
+    </div>
+
+    <button class="maria-ai__toggle" id="mariaAiToggle" type="button" aria-expanded="false" aria-controls="mariaAiPanel">
+      <span class="maria-ai__label">
+        <span class="maria-ai__label-text">Ask Maria AI</span>
+        <span class="maria-ai__pulse" aria-hidden="true"></span>
+      </span>
+      <span class="maria-ai__spark maria-ai__avatar-badge" aria-hidden="true">
+        <svg viewBox="0 0 46 46" role="presentation" focusable="false">
+          <defs>
+            <radialGradient id="maiBg" cx="34%" cy="24%" r="82%">
+              <stop offset="0%" stop-color="#1B6E58"/>
+              <stop offset="55%" stop-color="#0B2C23"/>
+              <stop offset="100%" stop-color="#040D0A"/>
+            </radialGradient>
+            <radialGradient id="maiBackLight" cx="30%" cy="18%" r="62%">
+              <stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.34"/>
+              <stop offset="60%" stop-color="#34D399" stop-opacity="0.08"/>
+              <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="maiSkin" cx="38%" cy="28%" r="78%">
+              <stop offset="0%" stop-color="#FFEDE0"/>
+              <stop offset="52%" stop-color="#F5C9AA"/>
+              <stop offset="100%" stop-color="#C68B6B"/>
+            </radialGradient>
+            <linearGradient id="maiHair" x1="18%" y1="6%" x2="84%" y2="96%">
+              <stop offset="0%" stop-color="#4A3324"/>
+              <stop offset="36%" stop-color="#24160F"/>
+              <stop offset="100%" stop-color="#0A0504"/>
+            </linearGradient>
+            <linearGradient id="maiBlazer" x1="16%" y1="0%" x2="86%" y2="100%">
+              <stop offset="0%" stop-color="#1A5A47"/>
+              <stop offset="55%" stop-color="#0C2A21"/>
+              <stop offset="100%" stop-color="#05100C"/>
+            </linearGradient>
+            <linearGradient id="maiPhone" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#34D399"/>
+              <stop offset="50%" stop-color="#10B981"/>
+              <stop offset="100%" stop-color="#D4AF37"/>
+            </linearGradient>
+            <linearGradient id="maiGold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#F9E7AE"/>
+              <stop offset="48%" stop-color="#E7C55C"/>
+              <stop offset="100%" stop-color="#9A7422"/>
+            </linearGradient>
+            <linearGradient id="maiLens" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#DFFFF6" stop-opacity="0.46"/>
+              <stop offset="48%" stop-color="#8FE8CF" stop-opacity="0.12"/>
+              <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.22"/>
+            </linearGradient>
+            <linearGradient id="maiRing" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#34D399" stop-opacity="0.15"/>
+              <stop offset="50%" stop-color="#F9E7AE"/>
+              <stop offset="100%" stop-color="#34D399" stop-opacity="0.15"/>
+            </linearGradient>
+            <radialGradient id="maiParticle" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FFF6D6"/>
+              <stop offset="60%" stop-color="#F3D37A" stop-opacity="0.8"/>
+              <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+
+          <circle cx="23" cy="23" r="20.4" fill="url(#maiBg)"/>
+          <circle cx="23" cy="23" r="20.4" fill="url(#maiBackLight)"/>
+          <circle cx="23" cy="23" r="20.4" fill="none" stroke="#F3D37A" stroke-width="0.8" opacity="0.5"/>
+          <circle cx="23" cy="23" r="19.4" fill="none" stroke="#34D399" stroke-width="0.5" opacity="0.35"/>
+
+          <!-- holographic base ring -->
+          <g class="mai-ring">
+            <ellipse cx="23" cy="41.4" rx="12.4" ry="2.9" fill="none" stroke="url(#maiRing)" stroke-width="1.3"/>
+            <ellipse cx="23" cy="41.4" rx="8.2" ry="1.8" fill="none" stroke="#34D399" stroke-width="0.7" opacity="0.55"/>
+            <ellipse cx="23" cy="41.6" rx="12.4" ry="2.9" fill="#34D399" opacity="0.12"/>
+          </g>
+
+          <g class="mai-char">
+            <!-- back bob hair -->
+            <path d="M11.4 20.4C10.6 12.2 15.8 6.6 23 6.6C30.2 6.6 35.4 12.2 34.6 20.4L35 28.8C32.6 31.4 29.4 30.8 28.2 28.2L17.8 28.2C16.6 30.8 13.4 31.4 11 28.8Z" fill="url(#maiHair)"/>
+            <path d="M12.4 21.6C12.2 14.4 16.6 9.4 22.6 9.2" stroke="#34D399" stroke-width="0.8" stroke-linecap="round" fill="none" opacity="0.4"/>
+            <!-- blazer and shoulders -->
+            <path d="M7.8 45C8.4 37.6 14.2 33.4 19.8 32.4L26.2 32.4C31.8 33.4 37.6 37.6 38.2 45Z" fill="url(#maiBlazer)"/>
+            <path d="M19.9 32.6L23 37.8L26.1 32.6L24 31.9L23 33.8L22 31.9Z" fill="#D9F7EC" opacity="0.92"/>
+            <path d="M19.9 32.6L17.4 38.6M26.1 32.6L28.6 38.6" stroke="url(#maiGold)" stroke-width="0.9" stroke-linecap="round" fill="none" opacity="0.85"/>
+            <path d="M28.6 38.6L30.2 45M17.4 38.6L15.8 45" stroke="#34D399" stroke-width="0.5" stroke-linecap="round" fill="none" opacity="0.34"/>
+            <!-- neck -->
+            <path d="M20.2 28.2H25.8V33.4C25.8 34.6 24.5 35.4 23 35.4C21.5 35.4 20.2 34.6 20.2 33.4Z" fill="#D7A083"/>
+            <path d="M20.2 28.8H25.8V30.8C24.6 31.9 21.4 31.9 20.2 30.8Z" fill="#B27A5C" opacity="0.5"/>
+            <!-- face -->
+            <ellipse cx="23" cy="21" rx="7.3" ry="8.4" fill="url(#maiSkin)"/>
+            <ellipse cx="15.8" cy="21.4" rx="1.1" ry="1.8" fill="#E4B08F"/>
+            <ellipse cx="30.2" cy="21.4" rx="1.1" ry="1.8" fill="#D49A78"/>
+            <!-- side-swept fringe -->
+            <path d="M14.6 19.6C14.6 12.8 18 9.2 23.2 9.2C28.4 9.2 31.6 12.8 31.5 20.2C29.7 15.4 27 13.8 23 13.9C18.8 14 16.4 15.6 14.6 19.6Z" fill="url(#maiHair)"/>
+            <path d="M17 11.8C19 10.2 21.4 9.6 24 9.9" stroke="#C89A63" stroke-width="0.7" stroke-linecap="round" fill="none" opacity="0.6"/>
+            <!-- brows and eyes behind glasses -->
+            <path d="M18.2 19.2C19.1 18.7 20.4 18.7 21.3 19.1M24.7 19.1C25.6 18.7 26.9 18.7 27.8 19.2" stroke="#3A2418" stroke-width="0.75" stroke-linecap="round" fill="none"/>
+            <ellipse cx="19.8" cy="21.4" rx="1.25" ry="1" fill="#2A1710"/>
+            <ellipse cx="26.2" cy="21.4" rx="1.25" ry="1" fill="#2A1710"/>
+            <circle cx="19.5" cy="21.1" r="0.35" fill="#FFFFFF" opacity="0.92"/>
+            <circle cx="25.9" cy="21.1" r="0.35" fill="#FFFFFF" opacity="0.92"/>
+            <!-- round glasses -->
+            <circle cx="19.8" cy="21.8" r="3.45" fill="url(#maiLens)" stroke="url(#maiGold)" stroke-width="0.95"/>
+            <circle cx="26.2" cy="21.8" r="3.45" fill="url(#maiLens)" stroke="url(#maiGold)" stroke-width="0.95"/>
+            <path d="M23.2 21.4C23.45 20.95 23.55 20.95 23.8 21.4" stroke="url(#maiGold)" stroke-width="0.8" stroke-linecap="round" fill="none"/>
+            <path d="M16.35 21.2L15.9 20.6M16.5 22.1L15.95 21.5" stroke="#FFFFFF" stroke-width="0.55" stroke-linecap="round" opacity="0.72"/>
+            <path d="M22.75 21.2L22.3 20.6M22.9 22.1L22.35 21.5" stroke="#FFFFFF" stroke-width="0.55" stroke-linecap="round" opacity="0.72"/>
+            <path d="M11.4 20.1L16.4 20.9M34.6 20.1L29.6 20.9" stroke="url(#maiGold)" stroke-width="0.75" stroke-linecap="round"/>
+            <!-- nose and lips -->
+            <path d="M23 22.9V24.6C22.4 24.9 22.2 25.2 22.5 25.35" stroke="#B47C5E" stroke-width="0.6" stroke-linecap="round" fill="none" opacity="0.8"/>
+            <path d="M21.4 26.8C22.1 26.45 22.6 26.6 23 26.8C23.4 26.6 23.9 26.45 24.6 26.8C24 27.7 23.5 27.95 23 27.95C22.5 27.95 22 27.7 21.4 26.8Z" fill="#C26E68"/>
+            <path d="M22.1 27.2C22.6 27.42 23.4 27.42 23.9 27.2" stroke="#F2ADA4" stroke-width="0.45" stroke-linecap="round" fill="none" opacity="0.8"/>
+            <!-- headphones: band, ear cups, mic -->
+            <path d="M11.9 20.6C11.4 12.6 16.4 7.7 23 7.7C29.6 7.7 34.6 12.6 34.1 20.6" stroke="url(#maiPhone)" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+            <path d="M10.9 19.8C10.7 13 15.7 8.7 21.6 8.3" stroke="url(#maiGold)" stroke-width="0.55" stroke-linecap="round" fill="none" opacity="0.75"/>
+            <rect x="8.5" y="16" width="4.5" height="8.2" rx="2.25" fill="#0B2620" stroke="url(#maiPhone)" stroke-width="1"/>
+            <rect x="9.5" y="17.8" width="2.5" height="4.6" rx="1.25" fill="none" stroke="url(#maiGold)" stroke-width="0.6" opacity="0.85"/>
+            <rect x="33" y="16" width="4.5" height="8.2" rx="2.25" fill="#0B2620" stroke="url(#maiPhone)" stroke-width="1"/>
+            <rect x="34" y="17.8" width="2.5" height="4.6" rx="1.25" fill="none" stroke="url(#maiGold)" stroke-width="0.6" opacity="0.85"/>
+            <path d="M10.8 23.6C11.8 27.4 14.6 29 18 29" stroke="url(#maiPhone)" stroke-width="0.8" stroke-linecap="round" fill="none" opacity="0.9"/>
+            <circle cx="18.4" cy="29" r="0.8" fill="url(#maiGold)"/>
+            <!-- rim light -->
+            <path d="M29.4 14.8C30.2 17 30.4 20.4 29.3 23.2" stroke="#F9E7AE" stroke-width="0.65" stroke-linecap="round" fill="none" opacity="0.55"/>
+          </g>
+
+          <!-- floating code and spark particles -->
+          <g class="mai-particles">
+            <g class="mai-particle mai-particle--1">
+              <circle cx="9.4" cy="7.6" r="2.6" fill="url(#maiParticle)" opacity="0.55"/>
+              <text x="9.4" y="8.5" text-anchor="middle" font-size="3.6" font-family="monospace" font-weight="700" fill="#F9E7AE">&lt;/&gt;</text>
+            </g>
+            <g class="mai-particle mai-particle--2">
+              <circle cx="38.4" cy="10.8" r="1.7" fill="url(#maiParticle)" opacity="0.6"/>
+              <path d="M38.4 9.2L38.8 10.4L40 10.8L38.8 11.2L38.4 12.4L38 11.2L36.8 10.8L38 10.4Z" fill="#A7F3D0" opacity="0.95"/>
+            </g>
+            <g class="mai-particle mai-particle--3">
+              <circle cx="32.2" cy="4.6" r="1.5" fill="url(#maiParticle)" opacity="0.6"/>
+              <path d="M32.2 3.3L32.55 4.25L33.5 4.6L32.55 4.95L32.2 5.9L31.85 4.95L30.9 4.6L31.85 4.25Z" fill="#F3D37A" opacity="0.95"/>
+            </g>
+          </g>
+        </svg>
+      </span>
+    </button>
+  </div>
+
+  <!-- ============ VIDEO DEMO MODAL ============ -->
+  <div class="video-modal" id="videoModal" hidden>
+    <div class="video-modal__scrim" data-video-close></div>
+    <div class="video-modal__box" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+      <header class="video-modal__head">
+        <span class="video-modal__eyebrow"><span aria-hidden="true"></span>Recorded demo</span>
+        <h2 class="video-modal__title" id="videoModalTitle">Project video demo</h2>
+        <button type="button" class="video-modal__close" data-video-close aria-label="Close video demo">
+          <span aria-hidden="true">&#10005;</span> Close
+        </button>
+      </header>
+      <div class="video-modal__stage">
+        <video
+          class="video-modal__video"
+          id="videoModalPlayer"
+          controls
+          playsinline
+          preload="metadata"
+          width="1280"
+          height="720"
+        ></video>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ SYSTEM ARCHITECTURE QUICK VIEW ============ -->
+  <div class="arch-modal" id="archModal" hidden>
+    <div class="arch-modal__scrim" data-arch-close></div>
+    <div class="arch-modal__box" role="dialog" aria-modal="true" aria-labelledby="archModalTitle">
+      <div class="arch-modal__head">
+        <p class="arch-modal__eyebrow"><span class="live-dot" aria-hidden="true"></span>System Blueprint</p>
+        <button type="button" class="arch-modal__close" data-arch-close aria-label="Close architecture view">
+          <span aria-hidden="true">✕</span> Close
+        </button>
+      </div>
+      <h2 class="arch-modal__title" id="archModalTitle">Project architecture</h2>
+      <p class="arch-modal__sub" id="archModalSub"></p>
+      <ol class="arch-flow" id="archFlow"></ol>
+      <div class="arch-cols">
+        <section class="arch-col">
+          <h3 class="arch-col__title">Role highlights</h3>
+          <ul class="arch-list" id="archRoles"></ul>
+        </section>
+        <section class="arch-col">
+          <h3 class="arch-col__title">Delivery notes</h3>
+          <ul class="arch-list" id="archNotes"></ul>
+        </section>
+      </div>
+      <p class="arch-modal__foot" id="archStack"></p>
+    </div>
+  </div>
+
+  <!-- ============ COMMAND PALETTE ============ -->
+  <div class="palette" id="palette" hidden>
+    <div class="palette__scrim" data-palette-close></div>
+    <div class="palette__panel" role="dialog" aria-modal="true" aria-labelledby="paletteTitle">
+      <h2 class="sr-only" id="paletteTitle">Command palette</h2>
+      <div class="palette__search">
+        <svg class="palette__search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.6-3.6" /></svg>
+        <input
+          class="palette__input"
+          id="paletteInput"
+          type="text"
+          role="combobox"
+          aria-expanded="true"
+          aria-controls="paletteList"
+          aria-autocomplete="list"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="Jump to a section or run an action…"
+        />
+        <kbd class="palette__esc">Esc</kbd>
+      </div>
+      <ul class="palette__list" id="paletteList" role="listbox" aria-labelledby="paletteTitle"></ul>
+      <p class="palette__empty" id="paletteEmpty" hidden>No matches. Try “projects”, “cv” or “whatsapp”.</p>
+      <div class="palette__foot" aria-hidden="true">
+        <span><kbd>↑</kbd><kbd>↓</kbd> navigate</span>
+        <span><kbd>↵</kbd> open</span>
+        <span><kbd>esc</kbd> close</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js?v=20261207u"></script>
+     
+</body>
+</html>
