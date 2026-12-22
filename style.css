@@ -10053,3 +10053,123 @@ div:has(> h3):not(:has(article)):not([class*="card"]):not([class*="bento"]):not(
     backdrop-filter: blur(4px) !important;
   }
 }
+
+/* ====================================================================== */
+/* MOBILE CLARITY — 3D LAPTOP & ORBITING ECOSYSTEM (<= 768px only)        */
+/* Appended only. Desktop above 768px is not touched.                     */
+/* The laptop and its orbiting language badges live in #laptop3dCanvas,   */
+/* so the wrapper that holds them carries the clarity boost.              */
+/* ====================================================================== */
+@media (max-width: 768px) {
+  /* 1. no faded opacity or dimming on the 3D laptop wrapper + canvas */
+  #laptop-3d-showcase,
+  #laptop-3d-showcase .container,
+  #laptop-3d-showcase .laptop-3d-showcase__stage,
+  #laptop-3d-showcase .laptop-3d-showcase__stage::before,
+  #laptop-3d-showcase .laptop-stage,
+  #laptop-3d-showcase .canvas-wrap,
+  #laptop-3d-showcase .laptop-3d-showcase__canvas,
+  #laptop-3d-showcase canvas {
+    opacity: 1 !important;
+    visibility: visible !important;
+    mix-blend-mode: normal !important;
+  }
+
+  /* 2. lightweight GPU clarity boost on the 3D laptop + orbiting icons */
+  #laptop-3d-showcase .laptop-3d-showcase__stage {
+    filter: brightness(1.18) contrast(1.1) saturate(1.15) !important;
+  }
+
+  /* 3. no dark overlay pseudo-element sits on top of the 3D laptop */
+  #laptop-3d-showcase::before,
+  #laptop-3d-showcase::after,
+  #laptop-3d-showcase .laptop-3d-showcase__stage::before,
+  #laptop-3d-showcase .laptop-3d-showcase__stage::after {
+    content: none !important;
+    display: none !important;
+    background: none !important;
+    pointer-events: none !important;
+  }
+
+  /* no rounded frame around the laptop: it floats on the page background */
+  #laptop-3d-showcase,
+  #laptop-3d-showcase .container,
+  #laptop-3d-showcase .laptop-3d-showcase__stage,
+  #laptop-3d-showcase .laptop-stage,
+  #laptop-3d-showcase .canvas-wrap,
+  #laptop-3d-showcase .laptop-3d-showcase__canvas,
+  #laptop-3d-showcase canvas {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    border-radius: 0 !important;
+  }
+
+  /* the small orbiting tech icons keep their own circular emerald/gold rims
+     (drawn inside the canvas); no extra CSS ring, blur or filter is added */
+  #laptop-3d-showcase .laptop-3d-showcase__canvas,
+  #laptop-3d-showcase canvas {
+    overflow: visible !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+
+  /* orbiting badges stay sharp: no blur filter, no extra animation */
+  #laptop-3d-showcase .laptop-3d-showcase__canvas * {
+    filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* ====================================================================== */
+/* MOBILE CLARITY — HERO 3D DEVELOPER, LAPTOP, RING & RISING BADGES       */
+/* Appended only. Scoped to <= 768px. No frame, box or overlay is added.   */
+/* The character, laptop, base ring and rising icons live in #heroCanvas. */
+/* ====================================================================== */
+@media (max-width: 768px) {
+  /* 1. clear wrapper: no fade, no frame, no box, no background */
+  #home .hero-visual,
+  #home .hero-visual .orb-frame,
+  #home .hero-visual .orb-frame canvas,
+  #heroCanvas {
+    opacity: 1 !important;
+    visibility: visible !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    border-radius: 0 !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+
+  /* 2. lightweight GPU clarity boost on the hero 3D character container */
+  #home .hero-visual .orb-frame {
+    filter: brightness(1.18) contrast(1.12) saturate(1.16) !important;
+  }
+
+  /* 3. no dark overlay pseudo-element dims the hero 3D character */
+  #home .hero-visual::before,
+  #home .hero-visual::after,
+  #home .hero-visual .orb-frame::after {
+    content: none !important;
+    display: none !important;
+    opacity: 0 !important;
+    background: none !important;
+    pointer-events: none !important;
+  }
+
+  #home .hero-visual .orb-frame::before {
+    pointer-events: none !important;
+  }
+
+  /* the caption chip under the canvas stays readable */
+  #home .hero-visual .orb-caption {
+    opacity: 1 !important;
+    position: relative;
+    z-index: 2;
+  }
+}
